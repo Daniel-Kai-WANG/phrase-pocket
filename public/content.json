@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 26,
-  "publishedAt": "2026-11-28T02:44:57.153Z",
+  "revision": 27,
+  "publishedAt": "2026-11-29T01:21:37.291Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -5839,6 +5839,78 @@
           "sample": "Can I leave my bags here until this afternoon?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-11-29-1",
+      "expression": "I'm knackered.",
+      "meaning": "I'm very tired or exhausted.",
+      "example": "I was on my feet all day, so I'm knackered.",
+      "pronunciation": "Australian pronunciation: NAK-uhd. Stress the first syllable; the final sound is a soft 'd'.",
+      "register": "Informal; common in everyday Australian English.",
+      "note": "Use it with friends or colleagues you know well. It refers to tiredness, not illness.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-11-29",
+      "scenarios": [
+        {
+          "setting": "After a long shift",
+          "prompt": "Your coworker asks why you’re heading straight home instead of joining them for dinner. What do you say?",
+          "sample": "I'm knackered after that shift, so I'm going to head home."
+        },
+        {
+          "setting": "After a day outdoors",
+          "prompt": "A friend asks how you feel after walking around all day. What do you say?",
+          "sample": "I'm knackered, but it was a great day out."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-29-2",
+      "expression": "That's a rip-off.",
+      "meaning": "That's unfairly expensive, or someone is charging much more than something is worth.",
+      "example": "Twenty dollars for a bottle of water? That's a rip-off.",
+      "pronunciation": "RIP-off. Put the main stress on 'rip' and say it as two clear syllables.",
+      "register": "Informal; direct and mildly critical.",
+      "note": "Use it when a price seems unreasonable. It can sound blunt, so soften it with 'I reckon' when speaking politely.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-11-29",
+      "scenarios": [
+        {
+          "setting": "At a tourist attraction",
+          "prompt": "You see the price for a small souvenir and think it’s far too high. What do you say to your friend?",
+          "sample": "That little magnet costs fifteen dollars? That's a rip-off."
+        },
+        {
+          "setting": "Discussing a phone plan",
+          "prompt": "Your friend tells you their monthly phone bill has gone up for the same service. What do you say?",
+          "sample": "If they haven't added anything, that's a rip-off."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-29-3",
+      "expression": "Give it a burl.",
+      "meaning": "Try something, especially to see whether you can do it or whether you like it.",
+      "example": "I've never used a paddleboard before, but I'll give it a burl.",
+      "pronunciation": "Give it a BURL. Say 'give it a' quickly, then stress 'burl'.",
+      "register": "Very informal Australian slang; friendly and conversational.",
+      "note": "Often used to encourage someone to try an activity or to say you'll try it yourself. It may be unfamiliar outside Australia.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-11-29",
+      "scenarios": [
+        {
+          "setting": "Trying a new sport",
+          "prompt": "Your friend offers to show you how to throw a frisbee, and you’re willing to try. What do you say?",
+          "sample": "Sure, I'll give it a burl. Show me how."
+        },
+        {
+          "setting": "Testing a new recipe",
+          "prompt": "A colleague shares an unusual recipe, and you’re curious enough to make it this weekend. What do you say?",
+          "sample": "It sounds interesting. I'll give it a burl on Saturday."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6109,6 +6181,16 @@
         "daily-2026-11-28-1",
         "daily-2026-11-28-2",
         "daily-2026-11-28-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-11-29",
+      "theme": "slang",
+      "phraseIds": [
+        "daily-2026-11-29-1",
+        "daily-2026-11-29-2",
+        "daily-2026-11-29-3"
       ],
       "origin": "generated"
     }
