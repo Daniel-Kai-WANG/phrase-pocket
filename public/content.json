@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 27,
-  "publishedAt": "2026-11-29T01:21:37.291Z",
+  "revision": 28,
+  "publishedAt": "2026-11-30T01:59:07.089Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -5911,6 +5911,78 @@
           "sample": "It sounds interesting. I'll give it a burl on Saturday."
         }
       ]
+    },
+    {
+      "id": "daily-2026-11-30-1",
+      "expression": "What's been the best part of your week?",
+      "meaning": "A friendly way to ask someone which part of their recent week they enjoyed most.",
+      "example": "The picnic was lovely. What's been the best part of your week?",
+      "pronunciation": "Stress BEST and WEEK. Say “what’s been” lightly and link the words smoothly.",
+      "register": "Casual and friendly.",
+      "note": "A good open question for catching up. You can answer it yourself first to make the conversation feel natural.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-11-30",
+      "scenarios": [
+        {
+          "setting": "Catching up with a friend",
+          "prompt": "Mention one enjoyable thing you did recently, then invite your friend to share.",
+          "sample": "The beach picnic was the highlight. What's been the best part of your week?"
+        },
+        {
+          "setting": "Chatting with a colleague on Friday",
+          "prompt": "Ask a colleague to share a positive moment from the past few days.",
+          "sample": "I finally finished that book I was reading. What's been the best part of your week?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-30-2",
+      "expression": "That must keep you busy.",
+      "meaning": "A warm response to hearing that someone has a demanding job, hobby, or routine.",
+      "example": "You work at the hospital and coach junior footy? That must keep you busy.",
+      "pronunciation": "Give the main stress to BUSY. In relaxed speech, “must” is often short and unstressed.",
+      "register": "Casual and friendly.",
+      "note": "Use it to show interest, then ask a follow-up question. It can sound insincere if you say it without responding to what the person told you.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-11-30",
+      "scenarios": [
+        {
+          "setting": "At a barbecue",
+          "prompt": "Someone says they train for marathons before work and have a full-time job. Respond with interest.",
+          "sample": "Training before work and doing a full-time job? That must keep you busy."
+        },
+        {
+          "setting": "Talking to a neighbour",
+          "prompt": "Your neighbour mentions volunteering at an animal shelter most weekends. Acknowledge their commitment.",
+          "sample": "You volunteer there most weekends? That must keep you busy."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-30-3",
+      "expression": "I've heard good things about it.",
+      "meaning": "A way to say that other people have recommended or spoken positively about a place, event, or experience.",
+      "example": "I've heard good things about that café. What do you recommend there?",
+      "pronunciation": "Link “heard good” smoothly. Stress GOOD and IT to make the positive opinion clear.",
+      "register": "Everyday and conversational.",
+      "note": "Use “it” when the place or experience is already clear. You can follow up by asking what the other person likes about it.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-11-30",
+      "scenarios": [
+        {
+          "setting": "Choosing a café with a friend",
+          "prompt": "Your friend suggests trying a new brunch spot. Show that you have heard positive reviews.",
+          "sample": "I've heard good things about it. Let's give it a try."
+        },
+        {
+          "setting": "Chatting about a local theatre show",
+          "prompt": "A friend mentions a comedy show in town. Respond positively and ask about their plans.",
+          "sample": "I've heard good things about it. What day are you thinking of going?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6191,6 +6263,16 @@
         "daily-2026-11-29-1",
         "daily-2026-11-29-2",
         "daily-2026-11-29-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-11-30",
+      "theme": "small-talk",
+      "phraseIds": [
+        "daily-2026-11-30-1",
+        "daily-2026-11-30-2",
+        "daily-2026-11-30-3"
       ],
       "origin": "generated"
     }
