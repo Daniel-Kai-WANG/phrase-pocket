@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 28,
-  "publishedAt": "2026-11-30T01:59:07.089Z",
+  "revision": 29,
+  "publishedAt": "2026-12-01T09:25:27.201Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -5983,6 +5983,78 @@
           "sample": "I've heard good things about it. What day are you thinking of going?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-01-1",
+      "expression": "Could we talk about where this is going?",
+      "meaning": "A gentle way to ask about the direction or future of a romantic relationship.",
+      "example": "I’ve really enjoyed spending time together. Could we talk about where this is going?",
+      "pronunciation": "Link “talk about” smoothly; give “where this is going” a calm, slightly rising tone.",
+      "register": "Informal and considerate; direct, but not confrontational.",
+      "note": "Choose a private, relaxed moment. It opens a conversation rather than demanding an immediate decision.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-01",
+      "scenarios": [
+        {
+          "setting": "After dating someone for a few months",
+          "prompt": "You enjoy seeing each other, but you’re unsure what you both want.",
+          "sample": "I’ve really enjoyed our time together. Could we talk about where this is going?"
+        },
+        {
+          "setting": "A quiet conversation at home",
+          "prompt": "Your partner avoids making plans beyond the next few weeks, and you want to understand why.",
+          "sample": "I don’t want to pressure you, but could we talk about where this is going?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-01-2",
+      "expression": "I need a bit of space",
+      "meaning": "A tactful way to say you need some time or distance to yourself, often to think or settle your emotions.",
+      "example": "I’m feeling overwhelmed after our argument. I need a bit of space, but I’d like to talk tomorrow.",
+      "pronunciation": "Stress “need” and “space”; “a bit of” is often said quickly as “uh bit of.”",
+      "register": "Informal and calm; can sound firm depending on your tone.",
+      "note": "If you can, say when you’ll be ready to reconnect so the other person knows you are not necessarily ending the relationship.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-01",
+      "scenarios": [
+        {
+          "setting": "After a disagreement with your partner",
+          "prompt": "You’re too upset to have a useful conversation right now.",
+          "sample": "I care about sorting this out, but I need a bit of space before we talk."
+        },
+        {
+          "setting": "During a busy week",
+          "prompt": "Your partner wants to spend the evening together, but you need some quiet time alone.",
+          "sample": "I’ve had a full-on week, so I need a bit of space tonight. Could we catch up tomorrow?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-01-3",
+      "expression": "That means a lot to me",
+      "meaning": "A warm way to say that someone’s kindness, support, or words are especially important to you.",
+      "example": "You remembered what I told you about my interview. That means a lot to me.",
+      "pronunciation": "Put the main stress on “means” and “lot”; say “to me” lightly and smoothly.",
+      "register": "Warm and sincere; suitable for partners, friends, and family.",
+      "note": "Use it when you want to show that a gesture genuinely matters, rather than giving a routine thank-you.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-01",
+      "scenarios": [
+        {
+          "setting": "A partner offers support before a difficult appointment",
+          "prompt": "Your partner rearranges their day so they can come with you.",
+          "sample": "Thanks for coming with me. That means a lot to me."
+        },
+        {
+          "setting": "A friend remembers an important date",
+          "prompt": "Your friend sends a thoughtful message on the anniversary of a significant event.",
+          "sample": "I really appreciate you remembering. That means a lot to me."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6273,6 +6345,16 @@
         "daily-2026-11-30-1",
         "daily-2026-11-30-2",
         "daily-2026-11-30-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "relationships",
+      "phraseIds": [
+        "daily-2026-12-01-1",
+        "daily-2026-12-01-2",
+        "daily-2026-12-01-3"
       ],
       "origin": "generated"
     }
