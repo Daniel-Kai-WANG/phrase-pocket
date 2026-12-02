@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 29,
-  "publishedAt": "2026-12-01T09:25:27.201Z",
+  "revision": 31,
+  "publishedAt": "2026-12-02T16:15:24.168Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6055,6 +6055,150 @@
           "sample": "I really appreciate you remembering. That means a lot to me."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-02-1",
+      "expression": "Could you clarify what you mean by …?",
+      "meaning": "A polite way to ask someone to explain an unclear point or be more specific.",
+      "example": "Could you clarify what you mean by “ready for launch” in this context?",
+      "pronunciation": "Say it smoothly: “Could you clarify” often sounds like “Couldja clarify”. Stress “clarify” and the key detail that follows.",
+      "register": "Polite and neutral; suitable for meetings, email and workplace chat.",
+      "note": "Add a specific word or phrase after “mean by”. It can sound more constructive if you explain what needs clarifying.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-02",
+      "scenarios": [
+        {
+          "setting": "A team meeting where a colleague gives an unclear time frame.",
+          "prompt": "Ask your colleague to explain what they mean by “soon”.",
+          "sample": "Could you clarify what you mean by “soon”? Are you thinking today or later this week?"
+        },
+        {
+          "setting": "A project discussion where the scope of a task is unclear.",
+          "prompt": "Ask your manager to explain what “the final version” should include.",
+          "sample": "Could you clarify what you mean by “the final version”? Should it include the updated figures as well?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-2",
+      "expression": "Could you send that through?",
+      "meaning": "A polite request for someone to send you a file, message or other information.",
+      "example": "Could you send that through when you get a chance?",
+      "pronunciation": "In quick speech, “could you” often blends into “couldja”. Give “send” and “through” clear stress.",
+      "register": "Neutral and common in Australian workplace conversation and email.",
+      "note": "“That” refers to something already mentioned. For a warmer tone, add “when you get a chance”; for a specific deadline, say when you need it.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-02",
+      "scenarios": [
+        {
+          "setting": "A colleague has mentioned a spreadsheet during a conversation.",
+          "prompt": "Ask them to share the spreadsheet with you.",
+          "sample": "Could you send that through after the meeting? I’ll check the figures this afternoon."
+        },
+        {
+          "setting": "A manager has described a new process but has not shared the written instructions.",
+          "prompt": "Ask your manager to share the instructions they mentioned.",
+          "sample": "Could you send that through when you have a moment? It would help me follow the new process."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-3",
+      "expression": "I’m waiting on …",
+      "meaning": "I’m expecting something or someone before I can continue or make a decision.",
+      "example": "I’m waiting on the supplier’s updated quote before I confirm the order.",
+      "pronunciation": "Stress “waiting” and the thing you’re expecting. In relaxed speech, “I’m” is often pronounced quickly as “um”.",
+      "register": "Neutral and widely used at work, especially in conversation and email.",
+      "note": "Follow it with the person, information or item you’re expecting. It can explain a delay without sounding like you’re blaming anyone.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-02",
+      "scenarios": [
+        {
+          "setting": "A teammate asks why you have not completed a report.",
+          "prompt": "Explain that you need the latest sales figures before you can finish it.",
+          "sample": "I’m waiting on the latest sales figures, so I should be able to finish the report once they arrive."
+        },
+        {
+          "setting": "Your team is deciding whether to confirm a delivery date.",
+          "prompt": "Explain that you need the client’s approval before giving a firm date.",
+          "sample": "I’m waiting on the client’s approval before I confirm a delivery date."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-1",
+      "expression": "Thanks for having me.",
+      "meaning": "A warm, polite way to thank someone for inviting you to their home or hosting an event.",
+      "example": "Thanks for having me—it was lovely to meet everyone.",
+      "pronunciation": "THANGKS fer HAV-ing mee; say it warmly, with the main stress on “having.”",
+      "register": "Polite and friendly; suitable in casual and semi-formal settings.",
+      "note": "You can say this when leaving, or in a message after the visit. It works for a meal, party or other hosted event.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-03",
+      "scenarios": [
+        {
+          "setting": "Leaving a friend’s dinner party",
+          "prompt": "Your friend hosted dinner and you’re saying goodbye. What could you say?",
+          "sample": "Thanks for having me. Dinner was delicious, and it was great to catch up."
+        },
+        {
+          "setting": "Sending a message after a barbecue",
+          "prompt": "You’ve just got home after being invited to a neighbour’s barbecue. Send a short thank-you.",
+          "sample": "Thanks for having me this afternoon—it was lovely meeting your friends."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-2",
+      "expression": "Good call.",
+      "meaning": "A casual way to say that someone made a sensible choice or suggested a good idea.",
+      "example": "Let’s take a jacket in case it gets cold. — Good call.",
+      "pronunciation": "GOOD call; stress “good,” and keep the two words flowing together.",
+      "register": "Informal and friendly; common in everyday conversation.",
+      "note": "Use it to agree with a decision or suggestion. It can stand alone as a brief response.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-03",
+      "scenarios": [
+        {
+          "setting": "Planning an outdoor catch-up",
+          "prompt": "A friend suggests meeting earlier to avoid the afternoon heat. How do you respond?",
+          "sample": "Good call. It’ll be much nicer before the sun gets too strong."
+        },
+        {
+          "setting": "Choosing a place to meet",
+          "prompt": "Someone suggests booking a table because the café is usually busy. What could you say?",
+          "sample": "Good call—I’d rather not have to wait around for a table."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-3",
+      "expression": "I owe you one.",
+      "meaning": "A friendly way to say you’re grateful for a favour and would like to return it sometime.",
+      "example": "Thanks for picking up my jacket. I owe you one.",
+      "pronunciation": "Eye OH you wun; put the strongest stress on “owe.”",
+      "register": "Informal and appreciative; often used with friends or colleagues.",
+      "note": "It usually expresses thanks rather than a literal promise to repay money. You can add “Thanks” to make your gratitude clearer.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-03",
+      "scenarios": [
+        {
+          "setting": "A friend saves you a seat",
+          "prompt": "Your friend keeps a seat for you when you arrive late. What do you say?",
+          "sample": "Thanks for saving me a spot—I owe you one."
+        },
+        {
+          "setting": "A neighbour helps carry groceries",
+          "prompt": "Your neighbour helps you bring several bags inside. Respond appreciatively.",
+          "sample": "I owe you one for helping with all those bags. Thanks!"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6355,6 +6499,26 @@
         "daily-2026-12-01-1",
         "daily-2026-12-01-2",
         "daily-2026-12-01-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "work",
+      "phraseIds": [
+        "daily-2026-12-02-1",
+        "daily-2026-12-02-2",
+        "daily-2026-12-02-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "social",
+      "phraseIds": [
+        "daily-2026-12-03-1",
+        "daily-2026-12-03-2",
+        "daily-2026-12-03-3"
       ],
       "origin": "generated"
     }
