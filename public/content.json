@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 31,
-  "publishedAt": "2026-12-02T16:15:24.168Z",
+  "revision": 32,
+  "publishedAt": "2026-12-03T20:35:31.596Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6199,6 +6199,78 @@
           "sample": "I owe you one for helping with all those bags. Thanks!"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-04-1",
+      "expression": "I'm still coming to terms with it.",
+      "meaning": "I'm gradually accepting or adjusting to something significant that has happened.",
+      "example": "The move happened so quickly that I'm still coming to terms with it.",
+      "pronunciation": "Stress COMING and TERMS: “I'm still COM-ing to TERMS with it.” Link “with it” smoothly.",
+      "register": "Neutral; suitable in conversation and writing.",
+      "note": "Use this for a major change or difficult news. It suggests the adjustment is still happening, rather than that you have already fully accepted it.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-04",
+      "scenarios": [
+        {
+          "setting": "After moving to a new city",
+          "prompt": "How are you feeling a few weeks after relocating for work?",
+          "sample": "I'm still coming to terms with it, but I'm starting to feel at home."
+        },
+        {
+          "setting": "After receiving unexpected family news",
+          "prompt": "A friend asks how you're doing after a big change in your family. What do you say?",
+          "sample": "I'm still coming to terms with it, so some days feel harder than others."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-04-2",
+      "expression": "I'm buzzing about it.",
+      "meaning": "I'm very excited and full of energy about something.",
+      "example": "I'm buzzing about the weekend trip—we've been planning it for months.",
+      "pronunciation": "“BUZZ-ing” has two syllables, with the stress on the first. Keep the sentence lively but relaxed.",
+      "register": "Informal; common in everyday conversation, including in Australia.",
+      "note": "Use it for positive excitement. You can also say “I'm buzzing about [event or plan].”",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-04",
+      "scenarios": [
+        {
+          "setting": "Talking with a colleague about an upcoming holiday",
+          "prompt": "Your colleague asks how you feel about your first trip to Tasmania. What do you say?",
+          "sample": "I'm buzzing about it—I've wanted to see the island for ages."
+        },
+        {
+          "setting": "Catching up with a friend before a concert",
+          "prompt": "Your friend asks how you feel about seeing your favourite band tonight. What do you say?",
+          "sample": "I'm buzzing about it. I can't wait for the show."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-04-3",
+      "expression": "I was taken aback.",
+      "meaning": "I was surprised, often because something happened or was said unexpectedly.",
+      "example": "I was taken aback when my manager praised my presentation in front of the whole team.",
+      "pronunciation": "Stress BACK: “I was taken a-BACK.” In quick speech, “taken” often sounds like “TAI-ken.”",
+      "register": "Neutral; a little more polished than simply saying “I was surprised.”",
+      "note": "Use it to describe your reaction to something unexpected. It can be followed by “by” and the cause: “I was taken aback by her comment.”",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-04",
+      "scenarios": [
+        {
+          "setting": "At a team meeting",
+          "prompt": "Your manager unexpectedly compliments your work in front of everyone. How did you react?",
+          "sample": "I was taken aback at first, but it was lovely to hear."
+        },
+        {
+          "setting": "At a dinner with friends",
+          "prompt": "Someone you barely know offers to help you move house. What was your reaction?",
+          "sample": "I was taken aback by the offer, but I really appreciated it."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6519,6 +6591,16 @@
         "daily-2026-12-03-1",
         "daily-2026-12-03-2",
         "daily-2026-12-03-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "feelings",
+      "phraseIds": [
+        "daily-2026-12-04-1",
+        "daily-2026-12-04-2",
+        "daily-2026-12-04-3"
       ],
       "origin": "generated"
     }
