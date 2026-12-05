@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 32,
-  "publishedAt": "2026-12-03T20:35:31.596Z",
+  "revision": 33,
+  "publishedAt": "2026-12-05T02:29:19.575Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6271,6 +6271,78 @@
           "sample": "I was taken aback by the offer, but I really appreciated it."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-05-1",
+      "expression": "Could I get a window seat, please?",
+      "meaning": "A polite way to ask for a seat beside a window.",
+      "example": "Could I get a window seat, please? I’d love to see the coastline.",
+      "pronunciation": "Stress WINDOW. Link “get a” smoothly: “get-uh”.",
+      "register": "Polite and suitable for everyday travel.",
+      "note": "You can use this when checking in for a flight or asking about seats on a coach. Add “if possible” to make the request sound even softer.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-05",
+      "scenarios": [
+        {
+          "setting": "At an airport check-in desk",
+          "prompt": "You’re checking in for a flight and would prefer to sit beside the window. What would you ask?",
+          "sample": "Could I get a window seat, please? If possible, I’d prefer one near the front."
+        },
+        {
+          "setting": "Booking a long-distance coach",
+          "prompt": "You’re buying a coach ticket and want a seat where you can look outside. What would you ask?",
+          "sample": "Could I get a window seat, please? I find the view makes the trip go faster."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-2",
+      "expression": "Does this ticket cover the return trip?",
+      "meaning": "A question asking whether a ticket includes travel back to where you started.",
+      "example": "Does this ticket cover the return trip, or do I need to buy another one?",
+      "pronunciation": "Stress TICKET, COVER and RETURN. The question rises slightly at the end.",
+      "register": "Neutral and polite.",
+      "note": "Use this when checking what a ticket includes. “Return trip” is common in Australia; “return journey” is another option.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-05",
+      "scenarios": [
+        {
+          "setting": "Buying a ferry ticket",
+          "prompt": "You’re travelling to an island and want to check whether you can use the same ticket to come back. What would you ask?",
+          "sample": "Does this ticket cover the return trip, or is it only for the journey there?"
+        },
+        {
+          "setting": "At a regional train station",
+          "prompt": "You’re unsure whether your train fare includes travel back later that day. What would you ask staff?",
+          "sample": "Does this ticket cover the return trip? I’m planning to come back this evening."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-3",
+      "expression": "How long is the stopover?",
+      "meaning": "A question asking how much time you will spend at a place between parts of a journey.",
+      "example": "How long is the stopover in Singapore before the connecting flight?",
+      "pronunciation": "Stress LONG and STOP. Say “stopover” as two clear beats: STOP-over.",
+      "register": "Neutral and conversational.",
+      "note": "Use this when a flight or other trip includes a planned break before continuing. A stopover is usually longer than a brief connection.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-05",
+      "scenarios": [
+        {
+          "setting": "Looking at an international flight itinerary",
+          "prompt": "Your flight changes planes in another city, but the schedule isn’t clear to you. What would you ask?",
+          "sample": "How long is the stopover in Auckland? I’m trying to work out whether I’ll have time for a meal."
+        },
+        {
+          "setting": "Talking with a travel agent",
+          "prompt": "An agent has suggested a route with a break in the middle. You want to know how much waiting time it involves. What would you ask?",
+          "sample": "How long is the stopover? I’d prefer not to wait at the airport all night."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6601,6 +6673,16 @@
         "daily-2026-12-04-1",
         "daily-2026-12-04-2",
         "daily-2026-12-04-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-05",
+      "theme": "travel",
+      "phraseIds": [
+        "daily-2026-12-05-1",
+        "daily-2026-12-05-2",
+        "daily-2026-12-05-3"
       ],
       "origin": "generated"
     }
