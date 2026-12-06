@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 33,
-  "publishedAt": "2026-12-05T02:29:19.575Z",
+  "revision": 34,
+  "publishedAt": "2026-12-06T01:46:00.856Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6343,6 +6343,78 @@
           "sample": "How long is the stopover? I’d prefer not to wait at the airport all night."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-06-1",
+      "expression": "I reckon…",
+      "meaning": "I think or believe something; often used to give an opinion or suggestion.",
+      "example": "I reckon we should leave before the traffic gets worse.",
+      "pronunciation": "Say “reckon” as REK-un, with the stress on the first syllable.",
+      "register": "Informal; common in everyday Australian English.",
+      "note": "You can use it before a statement: “I reckon it’ll be busy.” It sounds conversational rather than formal.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-06",
+      "scenarios": [
+        {
+          "setting": "Talking with a friend about a new café",
+          "prompt": "Your friend asks what you thought of the coffee there.",
+          "sample": "I reckon the coffee’s better than the place near the station."
+        },
+        {
+          "setting": "Planning a weekend outing",
+          "prompt": "Your group is deciding whether to go early or later in the day.",
+          "sample": "I reckon we should go early, before it gets too hot."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-06-2",
+      "expression": "heaps",
+      "meaning": "A lot of something, or very much. It can describe a quantity or intensify an adjective.",
+      "example": "There’s heaps of room at the back if you want to sit together.",
+      "pronunciation": "Say “heaps” as HEEPS, in one syllable.",
+      "register": "Informal and very common in Australian conversation.",
+      "note": "Use “heaps of” before a noun, as in “heaps of time,” or on its own after a verb, as in “Thanks heaps.”",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-06",
+      "scenarios": [
+        {
+          "setting": "At a community event",
+          "prompt": "Someone asks if there’s enough space for your group to sit together.",
+          "sample": "There’s heaps of room over by the windows."
+        },
+        {
+          "setting": "After a colleague covers your shift",
+          "prompt": "You want to thank them warmly but casually.",
+          "sample": "Thanks heaps for covering my shift yesterday."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-06-3",
+      "expression": "have a crack at something",
+      "meaning": "To try to do something, especially when it may be challenging or unfamiliar.",
+      "example": "I’ve never used this machine before, but I’ll have a crack at it.",
+      "pronunciation": "In relaxed speech, “have a” often sounds like “hav-a”; keep the stress on “crack.”",
+      "register": "Informal and particularly familiar in Australian English.",
+      "note": "Use “have a crack at” followed by a noun or an -ing verb. It’s friendly and casual, so avoid it in formal reports.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-06",
+      "scenarios": [
+        {
+          "setting": "A first indoor climbing session",
+          "prompt": "A friend asks whether you want to try the beginner wall.",
+          "sample": "I’ve never tried indoor climbing, but I’ll have a crack at it."
+        },
+        {
+          "setting": "A small repair at home",
+          "prompt": "Someone notices a loose handle and asks if you can help with it.",
+          "sample": "I can have a crack at fixing it after work."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6683,6 +6755,16 @@
         "daily-2026-12-05-1",
         "daily-2026-12-05-2",
         "daily-2026-12-05-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "slang",
+      "phraseIds": [
+        "daily-2026-12-06-1",
+        "daily-2026-12-06-2",
+        "daily-2026-12-06-3"
       ],
       "origin": "generated"
     }
