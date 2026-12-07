@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 34,
-  "publishedAt": "2026-12-06T01:46:00.856Z",
+  "revision": 35,
+  "publishedAt": "2026-12-07T01:55:47.185Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6415,6 +6415,78 @@
           "sample": "I can have a crack at fixing it after work."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-07-1",
+      "expression": "It's nice to finally put a face to the name.",
+      "meaning": "A friendly way to say you are pleased to meet someone you have heard about before.",
+      "example": "Mia has told me so much about you. It's nice to finally put a face to the name.",
+      "pronunciation": "Stress “nice,” “face” and “name”; link “put a” smoothly: /pʊtə/.",
+      "register": "Friendly and polite; suitable for casual or professional introductions.",
+      "note": "Use this when you have heard about someone before meeting them. It can sound warm without being overly familiar.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-07",
+      "scenarios": [
+        {
+          "setting": "Meeting a colleague's friend at a barbecue",
+          "prompt": "Your colleague introduces you to a friend they have mentioned several times. Respond warmly.",
+          "sample": "It's nice to finally put a face to the name. I've heard lovely things about you."
+        },
+        {
+          "setting": "Meeting a new team member at work",
+          "prompt": "A manager introduces you to someone whose work you have heard about. Say something welcoming.",
+          "sample": "Hi, Priya. It's nice to finally put a face to the name. Welcome to the team."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-2",
+      "expression": "I've been meaning to check this place out.",
+      "meaning": "You have wanted to visit a place for a while and are pleased to be there now.",
+      "example": "I've been meaning to check this place out since my friends recommended it.",
+      "pronunciation": "The words “been meaning to” often run together: “bin-mee-ning-tə.” Give “check” and “place” clear stress.",
+      "register": "Casual and natural in conversation with friends or acquaintances.",
+      "note": "Use it as a simple conversation starter when you arrive somewhere new. “Check out” means visit or take a look at something.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-07",
+      "scenarios": [
+        {
+          "setting": "At a newly opened café with a friend",
+          "prompt": "Your friend asks what you think of the café. You have wanted to visit for a while.",
+          "sample": "It looks great so far. I've been meaning to check this place out."
+        },
+        {
+          "setting": "At a local weekend market",
+          "prompt": "Someone asks whether you have visited the market before. This is your first visit, and you had heard about it.",
+          "sample": "Not yet—I've been meaning to check this place out for ages."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-3",
+      "expression": "How's your day been treating you?",
+      "meaning": "A relaxed way to ask whether someone's day has been going well or badly.",
+      "example": "You look like you've had a busy morning. How's your day been treating you?",
+      "pronunciation": "In quick speech, “How's your” may sound like “howz-yər.” Keep the question's tone light and friendly.",
+      "register": "Informal and friendly; best with people you know or in relaxed settings.",
+      "note": "This is more conversational than a formal enquiry. It invites the other person to share a little about how their day is going.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-07",
+      "scenarios": [
+        {
+          "setting": "Catching up with a neighbour outside your home",
+          "prompt": "Your neighbour has just finished work and looks a little tired. Check in casually.",
+          "sample": "You look like it's been a big day. How's your day been treating you?"
+        },
+        {
+          "setting": "Chatting to a friend while waiting for coffee",
+          "prompt": "Your friend mentions they have had several errands to do today. Ask how things are going overall.",
+          "sample": "Sounds like you've been running around. How's your day been treating you?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6765,6 +6837,16 @@
         "daily-2026-12-06-1",
         "daily-2026-12-06-2",
         "daily-2026-12-06-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "small-talk",
+      "phraseIds": [
+        "daily-2026-12-07-1",
+        "daily-2026-12-07-2",
+        "daily-2026-12-07-3"
       ],
       "origin": "generated"
     }
