@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 35,
-  "publishedAt": "2026-12-07T01:55:47.185Z",
+  "revision": 36,
+  "publishedAt": "2026-12-08T06:47:20.753Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6487,6 +6487,78 @@
           "sample": "Sounds like you've been running around. How's your day been treating you?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-08-1",
+      "expression": "meet someone halfway",
+      "meaning": "To compromise by making a reasonable adjustment, while the other person does the same.",
+      "example": "We both want to spend the weekend together, so let’s meet each other halfway and alternate between family visits and quiet weekends.",
+      "pronunciation": "Stress “meet” and the first syllable of “halfway”: MEET someone HALF-way.",
+      "register": "Neutral and conversational.",
+      "note": "Use this when both people need to give a little; it suggests cooperation rather than one person giving in completely.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-08",
+      "scenarios": [
+        {
+          "setting": "A couple deciding how to divide their weekends between friends and time alone.",
+          "prompt": "How could you suggest a fair arrangement when you want different things?",
+          "sample": "I’d like to see our friends sometimes, but I also need quiet weekends. Could we meet each other halfway and alternate?"
+        },
+        {
+          "setting": "Partners choosing a place to live when one prefers the city and the other prefers the suburbs.",
+          "prompt": "What could you say to suggest a compromise?",
+          "sample": "Neither of us has to get exactly what we want. Maybe we can meet halfway and look at a suburb near a train line."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-2",
+      "expression": "give someone the benefit of the doubt",
+      "meaning": "To choose to believe someone may have a reasonable explanation, rather than assuming the worst.",
+      "example": "I’ll give Alex the benefit of the doubt and ask what happened before I assume they ignored my message.",
+      "pronunciation": "Say “benefit” with the stress on the first syllable: BEN-uh-fit. Keep “of the” light and quick.",
+      "register": "Neutral; common in everyday conversation.",
+      "note": "It’s useful when you don’t yet know why someone acted a certain way. It doesn’t mean you have to agree with them or ignore a repeated problem.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-08",
+      "scenarios": [
+        {
+          "setting": "Your partner arrives late and hasn’t explained why.",
+          "prompt": "How could you avoid jumping to conclusions?",
+          "sample": "I’ll give you the benefit of the doubt for now. Was there a problem on the way home?"
+        },
+        {
+          "setting": "A friend cancels plans at short notice for the first time.",
+          "prompt": "What could you say to respond with patience?",
+          "sample": "Let’s give her the benefit of the doubt—she may have had something unexpected come up."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-3",
+      "expression": "set a boundary",
+      "meaning": "To clearly state a limit about what you are comfortable with or able to do.",
+      "example": "I care about you, but I need to set a boundary: I can’t answer work calls during dinner every night.",
+      "pronunciation": "Stress “bound” in “boundary”: BOWN-duh-ree. The phrase is usually said calmly and clearly.",
+      "register": "Neutral, though it can sound a little formal or therapeutic in casual conversation.",
+      "note": "Follow it with the specific limit, using clear and respectful language. A boundary describes what you will accept or do, rather than controlling another person.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-08",
+      "scenarios": [
+        {
+          "setting": "A relative often drops by without checking first.",
+          "prompt": "How could you politely explain what would work better for you?",
+          "sample": "I’m happy to see you, but I need to set a boundary: please call or message before you come over."
+        },
+        {
+          "setting": "Your partner expects you to reply to messages immediately while you’re at work.",
+          "prompt": "What could you say to explain your limit?",
+          "sample": "I need to set a boundary around messages during work. I’ll reply when I have a break."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6847,6 +6919,16 @@
         "daily-2026-12-07-1",
         "daily-2026-12-07-2",
         "daily-2026-12-07-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "relationships",
+      "phraseIds": [
+        "daily-2026-12-08-1",
+        "daily-2026-12-08-2",
+        "daily-2026-12-08-3"
       ],
       "origin": "generated"
     }
