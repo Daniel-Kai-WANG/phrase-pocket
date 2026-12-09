@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 36,
-  "publishedAt": "2026-12-08T06:47:20.753Z",
+  "revision": 37,
+  "publishedAt": "2026-12-09T04:51:20.622Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6559,6 +6559,78 @@
           "sample": "I need to set a boundary around messages during work. I’ll reply when I have a break."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-09-1",
+      "expression": "I'm following up on ...",
+      "meaning": "I’m contacting someone again to check on progress or get a response about something discussed or sent earlier.",
+      "example": "I'm following up on the proposal I sent last week. Have you had a chance to review it?",
+      "pronunciation": "Stress FOLLOW and UP; say it smoothly as “I’m FOLLOWing UP on …”.",
+      "register": "Neutral and professional; common in workplace emails and conversations.",
+      "note": "Add the topic after “on”. To sound polite, briefly explain the context or include a gentle question.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-09",
+      "scenarios": [
+        {
+          "setting": "Email to a client",
+          "prompt": "You sent a quote several days ago and haven’t heard back. Write a polite message asking if they’ve reviewed it.",
+          "sample": "I'm following up on the quote I sent on Monday. Please let me know if you have any questions."
+        },
+        {
+          "setting": "Conversation with a colleague",
+          "prompt": "A teammate was going to send you some figures, but you haven’t received them yet. Ask about them without sounding annoyed.",
+          "sample": "I'm following up on the figures for the report. Do you think you’ll be able to send them through today?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-2",
+      "expression": "Could you walk me through ...?",
+      "meaning": "Could you explain a process or task step by step?",
+      "example": "Could you walk me through the new expenses process before I submit my claim?",
+      "pronunciation": "Stress WALK and THROUGH; keep “could you” light and connected, like “Couldja WALK me THROUGH …?”",
+      "register": "Polite and natural in professional conversation; also suitable for a workplace message.",
+      "note": "Use it when you need a practical explanation, not just a brief definition. Name the process or task after “through”.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-09",
+      "scenarios": [
+        {
+          "setting": "Starting a new job",
+          "prompt": "You need to submit a claim in an unfamiliar system. Ask a colleague to explain the steps.",
+          "sample": "Could you walk me through how to submit a travel expense claim?"
+        },
+        {
+          "setting": "Project handover",
+          "prompt": "A teammate is handing a task over to you. Ask them to explain what happens from start to finish.",
+          "sample": "Could you walk me through the client handover process before I take it over?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-3",
+      "expression": "That works on my end.",
+      "meaning": "That arrangement is suitable for me, especially a proposed time, date, or plan.",
+      "example": "Thanks for suggesting Thursday afternoon. That works on my end.",
+      "pronunciation": "Stress WORKS and END; link the words smoothly: “That works-on-my-end.”",
+      "register": "Neutral and professional, with a conversational tone.",
+      "note": "It’s a concise way to confirm a plan. “On my end” means from your side; the other person may still need to confirm.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-09",
+      "scenarios": [
+        {
+          "setting": "Scheduling a meeting",
+          "prompt": "A colleague suggests meeting at 10 a.m. on Wednesday, and you are free then. Reply to confirm.",
+          "sample": "Wednesday at 10? That works on my end."
+        },
+        {
+          "setting": "Agreeing to a revised plan",
+          "prompt": "Your manager suggests sending the draft by Friday instead of Thursday, and that timing is fine for you. Respond.",
+          "sample": "Friday is fine for the draft. That works on my end."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -6929,6 +7001,16 @@
         "daily-2026-12-08-1",
         "daily-2026-12-08-2",
         "daily-2026-12-08-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "work",
+      "phraseIds": [
+        "daily-2026-12-09-1",
+        "daily-2026-12-09-2",
+        "daily-2026-12-09-3"
       ],
       "origin": "generated"
     }
