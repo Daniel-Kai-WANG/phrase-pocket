@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 37,
-  "publishedAt": "2026-12-09T04:51:20.622Z",
+  "revision": 38,
+  "publishedAt": "2026-12-10T08:53:18.804Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6631,6 +6631,78 @@
           "sample": "Friday is fine for the draft. That works on my end."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-10-1",
+      "expression": "Mind if I join you?",
+      "meaning": "A friendly way to ask whether you can sit or spend time with someone who is already there.",
+      "example": "You all look like you’re having a good chat. Mind if I join you?",
+      "pronunciation": "Say it smoothly: “Mind if I JOIN you?” The unstressed “if I” often runs together.",
+      "register": "Informal and polite.",
+      "note": "It works well at casual events or shared tables. A smile and relaxed tone make it sound welcoming rather than intrusive.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-10",
+      "scenarios": [
+        {
+          "setting": "At a community event where a few people are chatting",
+          "prompt": "You recognise one person in a group and would like to join their conversation. What could you say?",
+          "sample": "Hi, Sam! Mind if I join you? I’ve just arrived."
+        },
+        {
+          "setting": "At a busy café with shared seating",
+          "prompt": "There’s an empty chair at a table with friendly-looking people. How could you ask before sitting down?",
+          "sample": "Excuse me, mind if I join you? There aren’t any other seats free."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-10-2",
+      "expression": "We should do this again sometime.",
+      "meaning": "A warm way to say you would like to meet again after an enjoyable time together.",
+      "example": "Thanks for lunch. We should do this again sometime.",
+      "pronunciation": "Link “should do” lightly, and give “again” a clear stress: “We should do this a-GAIN sometime.”",
+      "register": "Informal and friendly.",
+      "note": "It can sound like a general suggestion. If you genuinely want to arrange another catch-up, follow it with a specific day or activity.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-10",
+      "scenarios": [
+        {
+          "setting": "Saying goodbye after a relaxed lunch with a new friend",
+          "prompt": "You enjoyed lunch and would like to express interest in meeting again. What could you say?",
+          "sample": "That was lovely. We should do this again sometime—maybe try that new place on King Street."
+        },
+        {
+          "setting": "Leaving a neighbourhood get-together",
+          "prompt": "You had a good time and want to leave the door open for another visit. What could you say to the host?",
+          "sample": "Thanks for having me. We should do this again sometime."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-10-3",
+      "expression": "I’ll let you get back to it.",
+      "meaning": "A considerate way to end a conversation so the other person can return to what they were doing.",
+      "example": "It was great catching up. I’ll let you get back to it.",
+      "pronunciation": "Use a relaxed rhythm: “I’ll LET you get BACK to it.” The final “to it” is often said quickly.",
+      "register": "Informal, polite, and considerate.",
+      "note": "It’s useful when someone seems busy or when you want to finish a chat gracefully. It can also work as a gentle closing even if they haven’t said they are busy.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-10",
+      "scenarios": [
+        {
+          "setting": "You’ve had a quick chat with a friend who is setting up for an event",
+          "prompt": "You want to end the conversation without keeping your friend from their preparations. What could you say?",
+          "sample": "It was great seeing you. I’ll let you get back to it—good luck with everything."
+        },
+        {
+          "setting": "A neighbour is sorting groceries while talking with you",
+          "prompt": "You’ve enjoyed chatting, but your neighbour has things to put away. How could you wrap up politely?",
+          "sample": "I’ll let you get back to it. Catch you later!"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7011,6 +7083,16 @@
         "daily-2026-12-09-1",
         "daily-2026-12-09-2",
         "daily-2026-12-09-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "social",
+      "phraseIds": [
+        "daily-2026-12-10-1",
+        "daily-2026-12-10-2",
+        "daily-2026-12-10-3"
       ],
       "origin": "generated"
     }
