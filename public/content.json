@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 38,
-  "publishedAt": "2026-12-10T08:53:18.804Z",
+  "revision": 39,
+  "publishedAt": "2026-12-11T10:20:56.941Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6703,6 +6703,78 @@
           "sample": "I’ll let you get back to it. Catch you later!"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-11-1",
+      "expression": "I'm feeling a bit flat",
+      "meaning": "I feel low in energy or mood, but not necessarily seriously upset.",
+      "example": "I’ve had a busy week, so I’m feeling a bit flat today.",
+      "pronunciation": "Say “a bit” quickly; put the main emphasis on “flat.”",
+      "register": "Casual and natural in everyday conversation.",
+      "note": "Use this for a mild dip in mood or energy. It can describe how you feel physically or emotionally.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-11",
+      "scenarios": [
+        {
+          "setting": "Chatting with a colleague on Monday",
+          "prompt": "How are you feeling after a big weekend?",
+          "sample": "I’m feeling a bit flat today, so I’ll keep things low-key tonight."
+        },
+        {
+          "setting": "Making plans with a friend",
+          "prompt": "Do you feel like going out, or would you rather stay in?",
+          "sample": "I’m feeling a bit flat, to be honest. Could we catch up another day?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-11-2",
+      "expression": "That took a weight off my shoulders",
+      "meaning": "That made me feel much less worried or burdened.",
+      "example": "Finding out the test results were fine took a weight off my shoulders.",
+      "pronunciation": "Link “took a” smoothly; stress “weight” and “shoulders.”",
+      "register": "Everyday and slightly expressive; suitable for work or social conversations.",
+      "note": "Use it after a worry, responsibility, or uncertainty has been resolved. The subject can be a situation or piece of news.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-11",
+      "scenarios": [
+        {
+          "setting": "Talking with a friend after a medical appointment",
+          "prompt": "How did you feel when you got the good news?",
+          "sample": "It took a weight off my shoulders when the doctor said everything looked fine."
+        },
+        {
+          "setting": "Discussing a completed project with a teammate",
+          "prompt": "How do you feel now that the final review is over?",
+          "sample": "Getting the approval took a weight off my shoulders."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-11-3",
+      "expression": "I'm over the moon",
+      "meaning": "I’m extremely happy about something.",
+      "example": "I’m over the moon that I got the job.",
+      "pronunciation": "The strongest stress is on “moon”; let “over the” flow together.",
+      "register": "Casual, warm, and enthusiastic.",
+      "note": "Use this for very good news or a happy outcome. It may sound too enthusiastic for a formal report.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-11",
+      "scenarios": [
+        {
+          "setting": "A friend asks about your job application",
+          "prompt": "What happened with the position you applied for?",
+          "sample": "I’m over the moon—I got the offer this morning."
+        },
+        {
+          "setting": "Sharing family news at a weekend gathering",
+          "prompt": "How do you feel about your daughter’s award?",
+          "sample": "I’m over the moon that she won. She worked so hard for it."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7093,6 +7165,16 @@
         "daily-2026-12-10-1",
         "daily-2026-12-10-2",
         "daily-2026-12-10-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "feelings",
+      "phraseIds": [
+        "daily-2026-12-11-1",
+        "daily-2026-12-11-2",
+        "daily-2026-12-11-3"
       ],
       "origin": "generated"
     }
