@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 39,
-  "publishedAt": "2026-12-11T10:20:56.941Z",
+  "revision": 40,
+  "publishedAt": "2026-12-12T10:35:11.311Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6775,6 +6775,78 @@
           "sample": "I’m over the moon that she won. She worked so hard for it."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-12-1",
+      "expression": "go through customs",
+      "meaning": "To have your belongings checked by officials when entering a country.",
+      "example": "We had to go through customs after collecting our bags.",
+      "pronunciation": "Stress GO and CUS: go through CUS-toms.",
+      "register": "Neutral; common in travel conversations.",
+      "note": "Customs checks goods and belongings. Passport checks are usually called immigration or border control.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-12",
+      "scenarios": [
+        {
+          "setting": "Arriving at an international airport",
+          "prompt": "What happens after you collect your checked luggage?",
+          "sample": "We go through customs, then look for the train into town."
+        },
+        {
+          "setting": "Planning what to declare at the border",
+          "prompt": "Your friend asks what you need to do with the food you brought. What do you say?",
+          "sample": "We should declare it and go through customs with it."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-12-2",
+      "expression": "miss a connection",
+      "meaning": "To arrive too late to catch the next flight, train, or other transport in a journey.",
+      "example": "Our first flight was delayed, so we missed our connection in Singapore.",
+      "pronunciation": "Stress MISS and CON: miss a con-NEC-tion.",
+      "register": "Neutral; widely used when discussing journeys.",
+      "note": "A connection is the next part of a journey, often a flight or train. You can say you missed your connection or missed a connection.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-12",
+      "scenarios": [
+        {
+          "setting": "Speaking to an airline employee",
+          "prompt": "Your first flight arrived late, and you need help finding another way to reach your destination. What do you explain?",
+          "sample": "My flight was delayed and I missed my connection. Could you help me find another one?"
+        },
+        {
+          "setting": "Reassuring a friend during a tight transfer",
+          "prompt": "Your friend is worried that a short transfer might cause problems. What do you say?",
+          "sample": "If we move quickly, we should be fine, but we might miss our connection."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-12-3",
+      "expression": "be held up",
+      "meaning": "To be delayed, often because of traffic, a problem, or an unexpected wait.",
+      "example": "We were held up by roadworks and got to the station just before the train left.",
+      "pronunciation": "Link the words smoothly: be held-up; stress HELD.",
+      "register": "Neutral and conversational.",
+      "note": "Use it to explain a delay: “I was held up in traffic.” It can also mean someone is being kept waiting.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-12",
+      "scenarios": [
+        {
+          "setting": "Texting someone who is waiting to pick you up",
+          "prompt": "Traffic is moving slowly, and you will arrive later than planned. What do you send?",
+          "sample": "Sorry, I’m being held up in traffic. I’ll be there in about twenty minutes."
+        },
+        {
+          "setting": "Explaining why you nearly missed a train",
+          "prompt": "A colleague asks why you arrived at the platform at the last minute. What do you tell them?",
+          "sample": "I was held up at the ticket machine, but I made it just in time."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7175,6 +7247,16 @@
         "daily-2026-12-11-1",
         "daily-2026-12-11-2",
         "daily-2026-12-11-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "travel",
+      "phraseIds": [
+        "daily-2026-12-12-1",
+        "daily-2026-12-12-2",
+        "daily-2026-12-12-3"
       ],
       "origin": "generated"
     }
