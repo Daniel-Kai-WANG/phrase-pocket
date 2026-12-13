@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 40,
-  "publishedAt": "2026-12-12T10:35:11.311Z",
+  "revision": 41,
+  "publishedAt": "2026-12-13T08:40:48.705Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6847,6 +6847,78 @@
           "sample": "I was held up at the ticket machine, but I made it just in time."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-13-1",
+      "expression": "a ripper",
+      "meaning": "Something excellent or impressive; also used to describe a great person or experience.",
+      "example": "We had a ripper of a day at the beach.",
+      "pronunciation": "RIP-uh; stress the first syllable, with a relaxed Australian final vowel.",
+      "register": "Informal Australian English.",
+      "note": "Often used with a noun, as in “a ripper of a day”. It sounds friendly and enthusiastic, but is too casual for formal writing.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-13",
+      "scenarios": [
+        {
+          "setting": "After a weekend camping trip",
+          "prompt": "Tell your friend the trip was especially good.",
+          "sample": "The weather held out and the campsite was beautiful—we had a ripper of a weekend."
+        },
+        {
+          "setting": "At a local café",
+          "prompt": "Tell the person who recommended the café that you really enjoyed the meal.",
+          "sample": "That was a ripper of a lunch. Thanks for recommending the place."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-13-2",
+      "expression": "have a yarn",
+      "meaning": "To have a relaxed, friendly conversation.",
+      "example": "I had a yarn with my neighbour while we waited for the bus.",
+      "pronunciation": "YAHN; one syllable, with a long “ah” sound.",
+      "register": "Informal Australian English; friendly and conversational.",
+      "note": "Usually suggests an easygoing chat rather than a serious or formal discussion. You can also say “have a yarn with someone”.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-13",
+      "scenarios": [
+        {
+          "setting": "Catching up with a former colleague",
+          "prompt": "Suggest a relaxed conversation over coffee sometime soon.",
+          "sample": "It’s been ages since we worked together. Want to have a yarn over coffee next week?"
+        },
+        {
+          "setting": "At a community event",
+          "prompt": "Tell someone you enjoyed talking with them and would like to continue later.",
+          "sample": "I’ve enjoyed our chat. Let’s have a yarn again after the talk."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-13-3",
+      "expression": "chuck a sickie",
+      "meaning": "To call in sick to work, often implying that the person is not genuinely ill.",
+      "example": "He chucked a sickie on Monday and went to the footy.",
+      "pronunciation": "CHUCK uh SIK-ee; give “chuck” and “sick” the strongest stress.",
+      "register": "Very informal Australian slang.",
+      "note": "This commonly implies dishonest sick leave, so use it carefully. For genuine illness, simply say “call in sick”.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-13",
+      "scenarios": [
+        {
+          "setting": "Discussing a colleague who missed work for a concert",
+          "prompt": "Explain that your colleague claimed to be sick but went to a show instead.",
+          "sample": "Apparently, he chucked a sickie so he could go to the concert."
+        },
+        {
+          "setting": "Talking about a rumour you heard at work",
+          "prompt": "Say that someone may have taken an unauthorised day off and mention you are not sure.",
+          "sample": "I heard Mia chucked a sickie yesterday, but I don’t know if that’s true."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7257,6 +7329,16 @@
         "daily-2026-12-12-1",
         "daily-2026-12-12-2",
         "daily-2026-12-12-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "slang",
+      "phraseIds": [
+        "daily-2026-12-13-1",
+        "daily-2026-12-13-2",
+        "daily-2026-12-13-3"
       ],
       "origin": "generated"
     }
