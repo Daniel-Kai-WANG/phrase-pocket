@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 41,
-  "publishedAt": "2026-12-13T08:40:48.705Z",
+  "revision": 42,
+  "publishedAt": "2026-12-14T09:00:44.685Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6919,6 +6919,78 @@
           "sample": "I heard Mia chucked a sickie yesterday, but I don’t know if that’s true."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-14-1",
+      "expression": "What’s your go-to …?",
+      "meaning": "A friendly way to ask what someone usually chooses or recommends in a particular situation.",
+      "example": "What’s your go-to coffee order when you need a pick-me-up?",
+      "pronunciation": "Say “go-to” as two clear beats: GOH-too. Keep the question light and conversational.",
+      "register": "Informal; suitable for everyday chats with friends, colleagues or people you’ve just met.",
+      "note": "Use a noun or activity after “go-to,” such as “lunch spot,” “weeknight meal” or “walking track.”",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-14",
+      "scenarios": [
+        {
+          "setting": "Chatting with a colleague near lunchtime",
+          "prompt": "Ask a colleague for a reliable nearby place to get lunch.",
+          "sample": "What’s your go-to lunch spot around here?"
+        },
+        {
+          "setting": "Talking with a neighbour about making dinner",
+          "prompt": "Ask what they tend to cook when they want an easy meal.",
+          "sample": "What’s your go-to easy dinner after a busy day?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-2",
+      "expression": "Is it always this busy?",
+      "meaning": "A casual question about whether a place is usually as crowded or lively as it is now.",
+      "example": "Is it always this busy on Saturday mornings?",
+      "pronunciation": "Link “is it” smoothly, and give “busy” a clear first syllable: BIZ-ee.",
+      "register": "Informal and polite; works well in cafés, shops, markets and other shared spaces.",
+      "note": "It can start a brief chat, but avoid asking if the other person seems rushed or uncomfortable.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-14",
+      "scenarios": [
+        {
+          "setting": "Waiting in a queue at a café",
+          "prompt": "Make a light comment to another person while you wait to order.",
+          "sample": "Is it always this busy around lunchtime?"
+        },
+        {
+          "setting": "At a weekend farmers’ market",
+          "prompt": "Ask a stallholder whether the crowd is typical for that time of day.",
+          "sample": "Is it always this busy first thing in the morning?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-3",
+      "expression": "I’ve been meaning to try that.",
+      "meaning": "Say this when something someone mentions has interested you and you have wanted to experience it for some time.",
+      "example": "I’ve been meaning to try that new bakery near the station.",
+      "pronunciation": "The unstressed “been” is often short; keep the rhythm flowing: “I’ve been MEAN-ing to TRY that.”",
+      "register": "Informal and friendly; useful as a natural response in everyday conversation.",
+      "note": "“That” refers to a place, food, activity or other experience just mentioned. It doesn’t necessarily mean you have made a plan to go.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-14",
+      "scenarios": [
+        {
+          "setting": "A friend recommends a weekend market",
+          "prompt": "Respond warmly after your friend says the market has great local food and crafts.",
+          "sample": "I’ve been meaning to try that market. What’s it like?"
+        },
+        {
+          "setting": "A colleague talks about a new bakery",
+          "prompt": "Show interest after your colleague mentions a bakery they recently visited.",
+          "sample": "I’ve been meaning to try that place. What do you recommend there?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7339,6 +7411,16 @@
         "daily-2026-12-13-1",
         "daily-2026-12-13-2",
         "daily-2026-12-13-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "small-talk",
+      "phraseIds": [
+        "daily-2026-12-14-1",
+        "daily-2026-12-14-2",
+        "daily-2026-12-14-3"
       ],
       "origin": "generated"
     }
