@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 42,
-  "publishedAt": "2026-12-14T09:00:44.685Z",
+  "revision": 44,
+  "publishedAt": "2026-12-15T15:00:17.494Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -6991,6 +6991,150 @@
           "sample": "I’ve been meaning to try that place. What do you recommend there?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-15-1",
+      "expression": "let your guard down",
+      "meaning": "To become more open and trusting with someone instead of hiding your feelings or being cautious.",
+      "example": "It took me a while to let my guard down, but I feel comfortable being myself with her now.",
+      "pronunciation": "Stress “guard” and “down”: let your GUARD down. Keep “your” short and relaxed.",
+      "register": "Informal; common in everyday conversation.",
+      "note": "Often used when talking about emotional trust. It can describe a gradual change, rather than a decision made all at once.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-15",
+      "scenarios": [
+        {
+          "setting": "A conversation after a few dates",
+          "prompt": "You want to explain why you were quiet at first but have started sharing more.",
+          "sample": "I was a bit cautious at first, but I’m starting to let my guard down around you."
+        },
+        {
+          "setting": "Talking with a friend about a new relationship",
+          "prompt": "Your friend asks why you seem more relaxed with your partner lately.",
+          "sample": "I’ve got to know him better, so I’ve been able to let my guard down."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-15-2",
+      "expression": "work through a rough patch",
+      "meaning": "To deal with a difficult period in a relationship and try to improve things together.",
+      "example": "They’ve had a few disagreements lately, but they’re committed to working through a rough patch.",
+      "pronunciation": "Stress “work,” “rough,” and “patch.” In quick speech, “through a” often flows together.",
+      "register": "Neutral; suitable for casual and more serious conversations.",
+      "note": "This suggests both people are trying to address the difficulty. It doesn’t guarantee that the relationship will continue.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-15",
+      "scenarios": [
+        {
+          "setting": "Checking in with a friend",
+          "prompt": "Your friend says they and their partner have been arguing more than usual, but both want to make things better.",
+          "sample": "I’m sorry things have been tense. It sounds like you’re both trying to work through a rough patch."
+        },
+        {
+          "setting": "Talking to your partner after a disagreement",
+          "prompt": "You want to say that recent problems haven’t changed your wish to keep trying together.",
+          "sample": "We haven’t had an easy few weeks, but I still want to work through this rough patch with you."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-15-3",
+      "expression": "take the next step",
+      "meaning": "To move a relationship forward by making a more serious commitment or change.",
+      "example": "After dating for a year, they decided to take the next step and move in together.",
+      "pronunciation": "Stress “next” and “step.” Link the words smoothly: take-the-next-step.",
+      "register": "Neutral; common in everyday conversation.",
+      "note": "The specific meaning depends on the situation: it might mean becoming exclusive, moving in together, or making another serious decision.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-15",
+      "scenarios": [
+        {
+          "setting": "A conversation with someone you’re dating",
+          "prompt": "You’ve been seeing each other for a while and want to discuss making the relationship more serious.",
+          "sample": "I really enjoy being with you, and I’m wondering if you’d like to take the next step."
+        },
+        {
+          "setting": "Chatting with a friend who is moving in with their partner",
+          "prompt": "Your friend tells you they’ve agreed to share a place with their partner.",
+          "sample": "That’s exciting! It sounds like you’re both ready to take the next step."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-16-1",
+      "expression": "get the green light",
+      "meaning": "Receive approval or permission to start or proceed with something.",
+      "example": "We can order the new laptops once the finance team gives us the green light.",
+      "pronunciation": "Say it in four beats: get the GREEN light. Stress GREEN; keep “the” light.",
+      "register": "Informal to neutral; common in workplace conversation.",
+      "note": "Use it when someone with authority approves a plan, purchase or next step. It is usually followed by “to” plus an action, or “for” plus a project.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-16",
+      "scenarios": [
+        {
+          "setting": "A project meeting",
+          "prompt": "Your team is waiting for approval before starting a new website. What would you say?",
+          "sample": "We’re ready to start as soon as the director gives us the green light."
+        },
+        {
+          "setting": "A conversation with a colleague",
+          "prompt": "A colleague asks whether they can book the training course. You are still waiting for budget approval. What would you tell them?",
+          "sample": "Not just yet—we need to get the green light from finance first."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-16-2",
+      "expression": "cover for someone",
+      "meaning": "Temporarily do someone’s work or take on their duties while they are away or busy.",
+      "example": "Could you cover for me at the front desk while I take my lunch break?",
+      "pronunciation": "Stress COVER: “KUV-er for someone.” The words “for someone” are usually said quickly.",
+      "register": "Neutral and conversational; widely used at work.",
+      "note": "You can cover for a person, or cover for them at a particular task or shift. It often suggests short-term help, rather than permanently taking over a role.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-16",
+      "scenarios": [
+        {
+          "setting": "A café during a busy shift",
+          "prompt": "Your teammate needs to step away briefly, and you can manage their station. What would you offer?",
+          "sample": "Go ahead—I can cover for you until you get back."
+        },
+        {
+          "setting": "A conversation about a colleague’s sick day",
+          "prompt": "Your manager asks how the team will handle an absent colleague’s customer calls. What would you suggest?",
+          "sample": "I can cover for Priya and take her calls this morning."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-16-3",
+      "expression": "take something offline",
+      "meaning": "Move a discussion away from the current meeting or group, often to talk separately or in more detail.",
+      "example": "We’re short on time, so let’s take the technical questions offline and continue with the agenda.",
+      "pronunciation": "Stress OFF in “OFFline”: take it off-LINE. In quick speech, “take it” may run together.",
+      "register": "Neutral workplace jargon; common in meetings, but less suitable for casual conversation.",
+      "note": "It usually means continuing the discussion separately after the meeting or in a smaller group. It does not necessarily mean disconnecting from the internet.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-16",
+      "scenarios": [
+        {
+          "setting": "A team meeting",
+          "prompt": "Two colleagues are discussing a detailed issue, but the meeting has other items to cover. How could you keep the agenda moving?",
+          "sample": "That’s worth discussing, but could we take it offline and return to the agenda for now?"
+        },
+        {
+          "setting": "A video call with a client",
+          "prompt": "A complex technical question comes up, and only two people need to work through it. What would you suggest?",
+          "sample": "Let’s take that offline after the call so we can go through it with the right people."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7421,6 +7565,26 @@
         "daily-2026-12-14-1",
         "daily-2026-12-14-2",
         "daily-2026-12-14-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "relationships",
+      "phraseIds": [
+        "daily-2026-12-15-1",
+        "daily-2026-12-15-2",
+        "daily-2026-12-15-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "work",
+      "phraseIds": [
+        "daily-2026-12-16-1",
+        "daily-2026-12-16-2",
+        "daily-2026-12-16-3"
       ],
       "origin": "generated"
     }
