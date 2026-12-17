@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 44,
-  "publishedAt": "2026-12-15T15:00:17.494Z",
+  "revision": 45,
+  "publishedAt": "2026-12-17T01:27:04.615Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7135,6 +7135,78 @@
           "sample": "Let’s take that offline after the call so we can go through it with the right people."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-17-1",
+      "expression": "break the ice",
+      "meaning": "To make people feel more relaxed and start talking in a new or awkward social situation.",
+      "example": "We played a quick guessing game to break the ice at the community dinner.",
+      "pronunciation": "Say it as 'break thee ice', with the main stress on BREAK and ICE.",
+      "register": "Neutral and common in everyday conversation.",
+      "note": "Use it for an activity or comment that helps people feel comfortable; it doesn't mean literally breaking ice.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-17",
+      "scenarios": [
+        {
+          "setting": "A neighbourhood barbecue where few guests know one another",
+          "prompt": "Suggest a simple way to help the guests start chatting.",
+          "sample": "We could ask everyone to share how they know the hosts to break the ice."
+        },
+        {
+          "setting": "The first meeting of a local book club",
+          "prompt": "Explain why the organiser has planned a light opening activity.",
+          "sample": "The organiser's planned a quick round of introductions to break the ice."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-17-2",
+      "expression": "keep someone company",
+      "meaning": "To stay with someone so they are not alone, especially while they wait or do something.",
+      "example": "I kept Maya company while she waited for her lift home.",
+      "pronunciation": "The stress falls on COM in 'company'; say 'keep someone company' smoothly, without a long pause.",
+      "register": "Neutral, warm, and suitable for everyday conversation.",
+      "note": "This often suggests friendly support, but it doesn't necessarily mean you are having a serious conversation.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-17",
+      "scenarios": [
+        {
+          "setting": "A friend is waiting at a café for a delayed train",
+          "prompt": "Offer to stay with your friend until their train arrives.",
+          "sample": "I can keep you company until your train comes."
+        },
+        {
+          "setting": "A neighbour is spending the evening alone while recovering from a minor illness",
+          "prompt": "Tell them you can visit for a while so they don't have to be alone.",
+          "sample": "Would you like me to drop by and keep you company for an hour?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-17-3",
+      "expression": "make a good impression",
+      "meaning": "To cause someone to think well of you when they first meet you or see how you behave.",
+      "example": "He made a good impression on the other volunteers by arriving early and offering to help.",
+      "pronunciation": "Put the main stress on GOOD and -PRESS-: 'make a good im-PRESS-ion'.",
+      "register": "Neutral; common in social and professional situations.",
+      "note": "Use it when talking about the effect your behaviour has on someone, not simply whether you enjoyed meeting them.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-17",
+      "scenarios": [
+        {
+          "setting": "A friend is meeting their partner's family for the first time",
+          "prompt": "Give your friend a reassuring suggestion about how to come across well.",
+          "sample": "Just be yourself and show interest in them; you'll make a good impression."
+        },
+        {
+          "setting": "A newcomer attends their first volunteer group gathering",
+          "prompt": "Describe how the newcomer seemed to the group after helping with the setup.",
+          "sample": "She made a good impression by pitching in without being asked."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7585,6 +7657,16 @@
         "daily-2026-12-16-1",
         "daily-2026-12-16-2",
         "daily-2026-12-16-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "social",
+      "phraseIds": [
+        "daily-2026-12-17-1",
+        "daily-2026-12-17-2",
+        "daily-2026-12-17-3"
       ],
       "origin": "generated"
     }
