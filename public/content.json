@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 45,
-  "publishedAt": "2026-12-17T01:27:04.615Z",
+  "revision": 46,
+  "publishedAt": "2026-12-17T23:40:59.911Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7207,6 +7207,78 @@
           "sample": "She made a good impression by pitching in without being asked."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-18-1",
+      "expression": "I feel left out",
+      "meaning": "I feel excluded from an activity or social group.",
+      "example": "I felt left out when everyone made plans without asking me.",
+      "pronunciation": "Say “left out” as two clear beats; link the words smoothly.",
+      "register": "Informal; natural in everyday conversation.",
+      "note": "Use this to describe your own feeling. It can sound direct, so explain what happened if you want to avoid blaming someone.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-18",
+      "scenarios": [
+        {
+          "setting": "A group of friends is organising a weekend outing.",
+          "prompt": "How might you describe your reaction if the others made plans without you?",
+          "sample": "I feel left out when everyone organises things in the group chat and no one checks with me."
+        },
+        {
+          "setting": "At work, colleagues discuss a project you were not invited to join.",
+          "prompt": "What could you say to explain how being excluded from the project affects you?",
+          "sample": "I feel left out of the project discussions, and I’d like to be included next time."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-18-2",
+      "expression": "I'm dreading it",
+      "meaning": "I feel worried or unhappy about something that is going to happen.",
+      "example": "I’m dreading the long drive in Friday traffic.",
+      "pronunciation": "Stress “dread” in “dreading”; keep “I’m” short and unstressed.",
+      "register": "Informal; common in everyday speech.",
+      "note": "Usually followed by “it” when the event is clear, or by a noun or an -ing verb: “I’m dreading the interview” or “I’m dreading giving my talk.”",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-18",
+      "scenarios": [
+        {
+          "setting": "You have an important presentation at work tomorrow.",
+          "prompt": "How would you tell a colleague that you feel anxious about tomorrow’s presentation?",
+          "sample": "I’m dreading it a bit, even though I’ve practised a few times."
+        },
+        {
+          "setting": "You are planning a visit to the dentist.",
+          "prompt": "What might you say when a friend asks how you feel about your appointment?",
+          "sample": "I’m dreading the appointment, but I know it won’t take long."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-18-3",
+      "expression": "I'm proud of myself",
+      "meaning": "I feel pleased with myself because I did something worthwhile or difficult.",
+      "example": "I’m proud of myself for speaking up in the meeting.",
+      "pronunciation": "Give “proud” the main stress, and link “proud of” smoothly: “proud-əv.”",
+      "register": "Neutral and natural in both casual and more formal conversation.",
+      "note": "Often followed by “for” and an -ing verb to explain what you did. It expresses self-recognition, not showing off.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-18",
+      "scenarios": [
+        {
+          "setting": "You have just finished your first week at a new job.",
+          "prompt": "How could you share a positive feeling about handling a challenging first week?",
+          "sample": "I’m proud of myself for asking questions and getting through my first week."
+        },
+        {
+          "setting": "You have been practising a new skill and finally completed a difficult task.",
+          "prompt": "What might you tell a friend about how you feel after reaching that goal?",
+          "sample": "I’m proud of myself for sticking with it until I could do it."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7667,6 +7739,16 @@
         "daily-2026-12-17-1",
         "daily-2026-12-17-2",
         "daily-2026-12-17-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "feelings",
+      "phraseIds": [
+        "daily-2026-12-18-1",
+        "daily-2026-12-18-2",
+        "daily-2026-12-18-3"
       ],
       "origin": "generated"
     }
