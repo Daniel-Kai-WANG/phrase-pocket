@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 46,
-  "publishedAt": "2026-12-17T23:40:59.911Z",
+  "revision": 47,
+  "publishedAt": "2026-12-18T23:45:25.813Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7279,6 +7279,78 @@
           "sample": "I’m proud of myself for sticking with it until I could do it."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-19-1",
+      "expression": "Could I get a late checkout?",
+      "meaning": "A polite way to ask if you can leave your hotel room later than the usual checkout time.",
+      "example": "Could I get a late checkout? My flight doesn’t leave until the afternoon.",
+      "pronunciation": "kuhd-eye get uh layt CHECK-out? Stress CHECK-out; link “could I” smoothly.",
+      "register": "Polite and neutral; suitable for hotels.",
+      "note": "Ask the front desk in advance if possible. Late checkout may depend on availability or involve a fee.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-19",
+      "scenarios": [
+        {
+          "setting": "Hotel reception",
+          "prompt": "You have an evening flight and would like to keep your room for a little longer. Ask the receptionist.",
+          "sample": "Could I get a late checkout? My flight isn’t until 7 pm."
+        },
+        {
+          "setting": "Hotel booking chat",
+          "prompt": "You’re arranging your stay and want to know if you can leave after the normal time.",
+          "sample": "Could I get a late checkout on Saturday, if the room is available?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-2",
+      "expression": "Do I need to tap off as well?",
+      "meaning": "A question about whether you must tap your card or device when leaving public transport, as well as when boarding.",
+      "example": "I tapped on when I got on the train. Do I need to tap off as well?",
+      "pronunciation": "duh-eye NEED tuh tap OFF as WELL? Stress “need,” “off” and “well.”",
+      "register": "Neutral and conversational.",
+      "note": "Fare systems differ across Australia, so check the signs or ask staff. On some services, tapping off affects the fare.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-19",
+      "scenarios": [
+        {
+          "setting": "Train station",
+          "prompt": "You’ve used your travel card to board and want to check what to do when you arrive.",
+          "sample": "Do I need to tap off as well, or is tapping on enough?"
+        },
+        {
+          "setting": "Bus stop",
+          "prompt": "You’re unsure whether your phone payment needs to be scanned when you get off the bus.",
+          "sample": "Do I need to tap off as well? I paid with my phone."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-3",
+      "expression": "Is there a shuttle into town?",
+      "meaning": "A way to ask whether a shared bus or van runs to the town or city centre.",
+      "example": "Is there a shuttle into town from the airport?",
+      "pronunciation": "iz thair uh SHUT-l in-tuh TOWN? Stress “shuttle” and “town”; say “there a” smoothly.",
+      "register": "Neutral and conversational.",
+      "note": "You can replace “town” with a destination, such as “the city centre” or a hotel name.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-19",
+      "scenarios": [
+        {
+          "setting": "Airport information desk",
+          "prompt": "You’ve just arrived and want to find out if shared transport goes to the city centre.",
+          "sample": "Is there a shuttle into town, or should I take the train?"
+        },
+        {
+          "setting": "Hotel reception",
+          "prompt": "You want to know if the hotel runs a shared vehicle from its location to the main shopping area.",
+          "sample": "Is there a shuttle into town from the hotel?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7749,6 +7821,16 @@
         "daily-2026-12-18-1",
         "daily-2026-12-18-2",
         "daily-2026-12-18-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "travel",
+      "phraseIds": [
+        "daily-2026-12-19-1",
+        "daily-2026-12-19-2",
+        "daily-2026-12-19-3"
       ],
       "origin": "generated"
     }
