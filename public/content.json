@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 47,
-  "publishedAt": "2026-12-18T23:45:25.813Z",
+  "revision": 48,
+  "publishedAt": "2026-12-19T23:07:49.435Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7351,6 +7351,78 @@
           "sample": "Is there a shuttle into town from the hotel?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-20-1",
+      "expression": "stoked",
+      "meaning": "Very pleased or excited about something.",
+      "example": "I’m stoked about the long weekend—we’re heading down the coast.",
+      "pronunciation": "Sounds like “stoked” in “soaked”; stress the whole one-syllable word.",
+      "register": "Informal and upbeat; common in everyday Australian English.",
+      "note": "Use it for genuine excitement or happiness. It’s casual, so avoid it in formal writing.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-20",
+      "scenarios": [
+        {
+          "setting": "A friend tells you they got tickets to a concert.",
+          "prompt": "React warmly to the good news and say you’re excited to go.",
+          "sample": "I’m stoked! I’ve wanted to see them live for ages."
+        },
+        {
+          "setting": "A colleague says your team’s project has been approved.",
+          "prompt": "Show that you’re pleased the project can go ahead.",
+          "sample": "That’s great news—I’m stoked we can finally get started."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-2",
+      "expression": "leg it",
+      "meaning": "To run or hurry away, usually because you need to get somewhere quickly or want to leave.",
+      "example": "We legged it to the station when we realised the train was about to leave.",
+      "pronunciation": "Say “leg” as in “let”, then “it”; put the stress on “leg”.",
+      "register": "Informal and conversational; understood in Australia and other varieties of English.",
+      "note": "It often suggests a quick, energetic dash. In casual speech, the past tense is “legged it”.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-20",
+      "scenarios": [
+        {
+          "setting": "You and a friend notice that your bus is pulling up across the road.",
+          "prompt": "Tell your friend you need to run over before it leaves.",
+          "sample": "Come on, let’s leg it before the driver shuts the doors."
+        },
+        {
+          "setting": "You’re telling someone why you arrived late to a meeting.",
+          "prompt": "Explain that you hurried from the station but still got delayed.",
+          "sample": "I legged it from the station, but the lights were against me."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-3",
+      "expression": "can’t be stuffed",
+      "meaning": "To not feel willing or motivated to do something.",
+      "example": "I can’t be stuffed cooking tonight, so let’s grab something on the way home.",
+      "pronunciation": "The main stress is on “stuffed”; it rhymes with “tuffed”.",
+      "register": "Very informal and mildly coarse; common in casual Australian speech.",
+      "note": "Use it with friends or people you know well, not in formal or professional situations. It means you lack the motivation, not necessarily that you’re physically exhausted.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-20",
+      "scenarios": [
+        {
+          "setting": "A friend suggests driving across town to browse shops after work.",
+          "prompt": "Politely say you don’t feel like making the trip tonight.",
+          "sample": "I can’t be stuffed going all the way across town tonight. Could we go another day?"
+        },
+        {
+          "setting": "Your housemate asks if you’ll cook dinner after a tiring day.",
+          "prompt": "Say you don’t have the motivation to cook and suggest an easy alternative.",
+          "sample": "I can’t be stuffed cooking—shall we order takeaway?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7831,6 +7903,16 @@
         "daily-2026-12-19-1",
         "daily-2026-12-19-2",
         "daily-2026-12-19-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-20",
+      "theme": "slang",
+      "phraseIds": [
+        "daily-2026-12-20-1",
+        "daily-2026-12-20-2",
+        "daily-2026-12-20-3"
       ],
       "origin": "generated"
     }
