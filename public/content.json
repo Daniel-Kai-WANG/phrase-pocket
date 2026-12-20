@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 48,
-  "publishedAt": "2026-12-19T23:07:49.435Z",
+  "revision": 49,
+  "publishedAt": "2026-12-20T23:39:02.481Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7423,6 +7423,78 @@
           "sample": "I can’t be stuffed cooking—shall we order takeaway?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-21-1",
+      "expression": "That reminds me…",
+      "meaning": "Use this to connect the conversation to something you have just remembered or thought of.",
+      "example": "That reminds me, have you tried the new café near the station?",
+      "pronunciation": "In natural Australian English, stress “minds” and let “that” and “me” flow lightly: that ri-MINDS me.",
+      "register": "Casual and widely appropriate.",
+      "note": "Use it as a bridge to a related topic. The connection can be fairly loose, but it should make sense to your listener.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-21",
+      "scenarios": [
+        {
+          "setting": "Chatting with a neighbour after they mention a local market.",
+          "prompt": "Continue the conversation by bringing up a nearby café you have been meaning to mention.",
+          "sample": "That reminds me, there’s a new café just around the corner. Have you been yet?"
+        },
+        {
+          "setting": "Talking with a colleague about weekend plans.",
+          "prompt": "Link their plans to a local event you just remembered.",
+          "sample": "That reminds me, there’s a food festival on this weekend. Are you going?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-21-2",
+      "expression": "Have you been following …?",
+      "meaning": "Ask whether someone has been keeping up with a series of events, news, or a competition.",
+      "example": "Have you been following the cricket this summer?",
+      "pronunciation": "Keep “been following” connected and fairly light; put the main stress on the topic: have you been FOLLOWing the CRICKET?",
+      "register": "Casual and neutral.",
+      "note": "Name a topic you think the other person might know about. If they have not followed it, invite them to share a different interest rather than quizzing them.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-21",
+      "scenarios": [
+        {
+          "setting": "A lunchtime chat during a major tennis tournament.",
+          "prompt": "Ask your colleague if they have kept up with the tournament.",
+          "sample": "Have you been following the tennis? The matches have been great this year."
+        },
+        {
+          "setting": "A conversation with a friend who enjoys television.",
+          "prompt": "Ask if they have kept up with a popular new series.",
+          "sample": "Have you been following that new mystery series? A few people at work are watching it."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-21-3",
+      "expression": "What's the occasion?",
+      "meaning": "Ask what special event or reason has brought people together or prompted a celebration.",
+      "example": "You’ve brought a cake—what’s the occasion?",
+      "pronunciation": "Stress the first syllable of “occasion” and link the words smoothly: what’s the oc-CA-sion?",
+      "register": "Casual and friendly.",
+      "note": "Use it when there is a visible clue, such as decorations, a cake, or a dressed-up group. On its own, it can sound a little direct, so a warm tone helps.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-21",
+      "scenarios": [
+        {
+          "setting": "You arrive at a friend’s home and see balloons and snacks.",
+          "prompt": "Ask your friend what people are celebrating.",
+          "sample": "These decorations look lovely—what’s the occasion?"
+        },
+        {
+          "setting": "A colleague brings a box of pastries into the office.",
+          "prompt": "Ask why your colleague has brought in a treat.",
+          "sample": "Those look delicious. What’s the occasion?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7913,6 +7985,16 @@
         "daily-2026-12-20-1",
         "daily-2026-12-20-2",
         "daily-2026-12-20-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "small-talk",
+      "phraseIds": [
+        "daily-2026-12-21-1",
+        "daily-2026-12-21-2",
+        "daily-2026-12-21-3"
       ],
       "origin": "generated"
     }
