@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 49,
-  "publishedAt": "2026-12-20T23:39:02.481Z",
+  "revision": 50,
+  "publishedAt": "2026-12-22T02:12:24.032Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7495,6 +7495,78 @@
           "sample": "Those look delicious. What’s the occasion?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-22-1",
+      "expression": "make up with someone",
+      "meaning": "To become friendly again with someone after an argument or disagreement.",
+      "example": "They had a misunderstanding, but they made up the next day.",
+      "pronunciation": "Stress “make” and “up”; link them smoothly: “make-up.”",
+      "register": "Informal; common in everyday conversation.",
+      "note": "Use “make up with” followed by the person. It describes repairing the relationship, not necessarily discussing every detail of the disagreement.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-22",
+      "scenarios": [
+        {
+          "setting": "Catching up with a friend",
+          "prompt": "Your friend asks whether you and your sister are speaking again after a disagreement.",
+          "sample": "Yes, we made up over the weekend and things feel much better now."
+        },
+        {
+          "setting": "Talking about housemates",
+          "prompt": "A colleague asks how things are between two housemates who argued about chores.",
+          "sample": "They made up after they agreed on a fairer way to share the chores."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-22-2",
+      "expression": "be on speaking terms",
+      "meaning": "To be willing to talk to someone, especially after a disagreement or period of tension.",
+      "example": "They’re not close anymore, but they’re still on speaking terms.",
+      "pronunciation": "Stress “speaking” and “terms”; say “terms” with a clear final z sound.",
+      "register": "Neutral; often used when describing a relationship that is polite but not especially warm.",
+      "note": "Usually used with “be”: “We’re on speaking terms” or “They aren’t on speaking terms.” It doesn’t necessarily mean the relationship has fully recovered.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-22",
+      "scenarios": [
+        {
+          "setting": "Discussing a family disagreement",
+          "prompt": "Someone asks if you still talk to your cousin after a family dispute.",
+          "sample": "We’re on speaking terms, but we haven’t had a proper catch-up yet."
+        },
+        {
+          "setting": "Talking about former partners",
+          "prompt": "A friend asks whether your friend and their former partner can communicate politely.",
+          "sample": "They’re on speaking terms and can sort out practical things without arguing."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-22-3",
+      "expression": "have a lot in common",
+      "meaning": "To share many interests, experiences, or opinions with another person.",
+      "example": "We realised we have a lot in common, especially when it comes to music and travel.",
+      "pronunciation": "Link “have a” smoothly, and put the main stress on “lot” and “common.”",
+      "register": "Neutral and widely used in everyday conversation.",
+      "note": "Use “have a lot in common with someone” to name the other person, or say “We have a lot in common.”",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-22",
+      "scenarios": [
+        {
+          "setting": "After meeting someone new",
+          "prompt": "Your friend asks what you talked about with someone you met at a dinner.",
+          "sample": "We have a lot in common, so we ended up chatting for ages."
+        },
+        {
+          "setting": "Talking about a new partner",
+          "prompt": "A family member asks what you and your new partner enjoy doing together.",
+          "sample": "We have a lot in common—we both love weekend walks and trying new cafés."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7995,6 +8067,16 @@
         "daily-2026-12-21-1",
         "daily-2026-12-21-2",
         "daily-2026-12-21-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-22",
+      "theme": "relationships",
+      "phraseIds": [
+        "daily-2026-12-22-1",
+        "daily-2026-12-22-2",
+        "daily-2026-12-22-3"
       ],
       "origin": "generated"
     }
