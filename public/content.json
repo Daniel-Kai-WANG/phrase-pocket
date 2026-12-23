@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 50,
-  "publishedAt": "2026-12-22T02:12:24.032Z",
+  "revision": 51,
+  "publishedAt": "2026-12-23T00:32:37.786Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7567,6 +7567,78 @@
           "sample": "We have a lot in common—we both love weekend walks and trying new cafés."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-23-1",
+      "expression": "I’ll take the first pass",
+      "meaning": "I’ll do the initial draft or preliminary review, which others can then refine.",
+      "example": "I’ll take the first pass at the client update and send it around for comments.",
+      "pronunciation": "Say “first pass” with the stress on “first”; link “take the” smoothly.",
+      "register": "Neutral and common in collaborative workplaces.",
+      "note": "Use this when offering to start a piece of work, not when promising a finished version.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-23",
+      "scenarios": [
+        {
+          "setting": "A team needs someone to draft a project update.",
+          "prompt": "How could you offer to write an initial version for the team to review?",
+          "sample": "I’ll take the first pass at the update and share it this afternoon."
+        },
+        {
+          "setting": "Your colleague asks who can do an initial check of a report.",
+          "prompt": "How could you volunteer to review it before the team discusses it?",
+          "sample": "I’ll take the first pass and flag anything that needs a closer look."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-2",
+      "expression": "Could we push this back?",
+      "meaning": "Could we move this meeting, deadline, or activity to a later time?",
+      "example": "Could we push this back to Thursday? I need another day to finish the figures.",
+      "pronunciation": "Stress “push” and “back”; the two words are usually said clearly and separately.",
+      "register": "Neutral and conversational; suitable for everyday workplace discussions.",
+      "note": "Say what new time you have in mind so the request is easy to act on. It usually means later, not earlier.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-23",
+      "scenarios": [
+        {
+          "setting": "A meeting is scheduled before you can prepare the material.",
+          "prompt": "How could you ask the organiser to move it to a later day?",
+          "sample": "Could we push this back to Friday so I can finish the presentation?"
+        },
+        {
+          "setting": "A client wants a report today, but your team needs more time.",
+          "prompt": "How could you suggest a later delivery date?",
+          "sample": "Could we push this back by a day and send you the complete version tomorrow?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-3",
+      "expression": "What’s the turnaround time?",
+      "meaning": "How long will it take to complete or deliver something?",
+      "example": "What’s the turnaround time for the equipment order?",
+      "pronunciation": "Stress “turn” and “time”; keep “around” light and flowing.",
+      "register": "Neutral; common in workplace conversations and service requests.",
+      "note": "Use it to ask about the expected duration from request to completion. You can make it more specific by naming the task.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-23",
+      "scenarios": [
+        {
+          "setting": "You are asking a supplier about a custom order.",
+          "prompt": "How could you ask how long the order will take?",
+          "sample": "What’s the turnaround time for these printed materials?"
+        },
+        {
+          "setting": "A colleague has sent a document for editing.",
+          "prompt": "How could you ask when they need the edited version back?",
+          "sample": "What’s the turnaround time you’re hoping for on this document?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8077,6 +8149,16 @@
         "daily-2026-12-22-1",
         "daily-2026-12-22-2",
         "daily-2026-12-22-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-23",
+      "theme": "work",
+      "phraseIds": [
+        "daily-2026-12-23-1",
+        "daily-2026-12-23-2",
+        "daily-2026-12-23-3"
       ],
       "origin": "generated"
     }
