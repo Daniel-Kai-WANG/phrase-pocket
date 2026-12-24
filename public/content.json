@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 51,
-  "publishedAt": "2026-12-23T00:32:37.786Z",
+  "revision": 52,
+  "publishedAt": "2026-12-24T00:27:48.557Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7639,6 +7639,78 @@
           "sample": "What’s the turnaround time you’re hoping for on this document?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-24-1",
+      "expression": "Bring a plate",
+      "meaning": "Bring some food to share at a gathering. In Australia, this usually means bringing food, not an empty plate.",
+      "example": "We’re having a barbecue on Sunday—could you bring a plate?",
+      "pronunciation": "Link “bring a” smoothly and put the stress on “plate.”",
+      "register": "Informal; common in Australia.",
+      "note": "If you’re unsure what to bring, ask the host what would be useful.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-24",
+      "scenarios": [
+        {
+          "setting": "A friend is organising a barbecue.",
+          "prompt": "Your friend asks what you could contribute. What do you say?",
+          "sample": "I can bring a plate—would a salad work?"
+        },
+        {
+          "setting": "You’re replying to an invitation to a shared lunch.",
+          "prompt": "The host asks whether you can bring something to eat. How do you respond?",
+          "sample": "Sure, I’ll bring a plate. Is anyone bringing dessert?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-2",
+      "expression": "Pop in",
+      "meaning": "Visit someone briefly, often as part of a trip somewhere else.",
+      "example": "I’ll pop in on my way home and drop off the book.",
+      "pronunciation": "Say it as two quick beats: “pop IN,” with light stress on “in.”",
+      "register": "Informal and conversational.",
+      "note": "For an unexpected visit, check first that the person is free.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-24",
+      "scenarios": [
+        {
+          "setting": "You’re planning to return a friend’s book.",
+          "prompt": "Tell your friend you can deliver it briefly after work.",
+          "sample": "I can pop in after work and bring your book back."
+        },
+        {
+          "setting": "A neighbour invites you over, but you have limited time.",
+          "prompt": "Say you can visit briefly before going elsewhere.",
+          "sample": "I can pop in for a few minutes before I head to the shops."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-3",
+      "expression": "Stay for a cuppa",
+      "meaning": "Remain for a cup of tea or coffee and a bit of conversation.",
+      "example": "You’ve come all this way—stay for a cuppa.",
+      "pronunciation": "“Cuppa” sounds like “cup-uh”; stress the first syllable.",
+      "register": "Friendly and informal; especially familiar in Australia and the UK.",
+      "note": "“Cuppa” often means tea or coffee, so it’s a relaxed invitation to chat as well as have a drink.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-24",
+      "scenarios": [
+        {
+          "setting": "A friend has stopped by to return something.",
+          "prompt": "Invite them to spend a little more time with you.",
+          "sample": "Thanks for bringing it over. Stay for a cuppa if you’ve got time."
+        },
+        {
+          "setting": "A guest says they need to leave soon.",
+          "prompt": "Offer them a drink and a short chat before they go.",
+          "sample": "Before you head off, would you stay for a cuppa?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8159,6 +8231,16 @@
         "daily-2026-12-23-1",
         "daily-2026-12-23-2",
         "daily-2026-12-23-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-24",
+      "theme": "social",
+      "phraseIds": [
+        "daily-2026-12-24-1",
+        "daily-2026-12-24-2",
+        "daily-2026-12-24-3"
       ],
       "origin": "generated"
     }
