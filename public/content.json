@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 52,
-  "publishedAt": "2026-12-24T00:27:48.557Z",
+  "revision": 53,
+  "publishedAt": "2026-12-25T00:19:45.840Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7711,6 +7711,78 @@
           "sample": "Before you head off, would you stay for a cuppa?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-25-1",
+      "expression": "I'm in a good headspace.",
+      "meaning": "I feel mentally and emotionally well enough to handle things.",
+      "example": "I was nervous about the interview, but I’m in a good headspace now.",
+      "pronunciation": "Stress GOOD and HEAD: “I’m in a good HEAD-space.”",
+      "register": "Informal and natural in everyday conversation.",
+      "note": "Use this to describe your general state of mind, rather than a brief moment of happiness.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-25",
+      "scenarios": [
+        {
+          "setting": "Catching up with a friend",
+          "prompt": "Your friend asks how you’re feeling after a difficult week. What could you say to let them know you’re doing well?",
+          "sample": "Thanks for checking in. I’m in a good headspace today."
+        },
+        {
+          "setting": "Before taking on a challenge",
+          "prompt": "A colleague asks if you’re ready to lead a presentation. How could you say you feel mentally prepared?",
+          "sample": "I’ve practised a few times, and I’m in a good headspace for it."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-25-2",
+      "expression": "I'm feeling a bit wound up.",
+      "meaning": "I feel tense, agitated, or annoyed, often because of something that has happened.",
+      "example": "I’m feeling a bit wound up after that traffic jam, so I’m going to take a few minutes to relax.",
+      "pronunciation": "Stress WOUND and UP; say it smoothly: “wound-up.”",
+      "register": "Informal; common in everyday conversation.",
+      "note": "A mild, conversational way to describe feeling tense or irritated. “A bit” softens the statement.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-25",
+      "scenarios": [
+        {
+          "setting": "Getting home after a stressful commute",
+          "prompt": "Your housemate asks why you’re being quiet. How could you explain that the trip home has left you tense?",
+          "sample": "I’m feeling a bit wound up after the drive. I just need a little quiet."
+        },
+        {
+          "setting": "Before a difficult conversation",
+          "prompt": "A friend asks whether you’re ready to talk to your neighbour about a noise problem. How could you say you’re too tense to talk calmly just yet?",
+          "sample": "I’m feeling a bit wound up, so I might wait until tomorrow to speak to them."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-25-3",
+      "expression": "I'm feeling sentimental.",
+      "meaning": "I feel tender or emotional, often because something reminds me of the past or of people I care about.",
+      "example": "Seeing the old photos made me feel sentimental about our school days.",
+      "pronunciation": "Stress MEN: “sen-ti-MEN-tal.” Keep the final syllable light.",
+      "register": "Neutral; suitable for casual conversation and more reflective moments.",
+      "note": "This often describes warm, slightly emotional feelings about memories, people, or meaningful occasions.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2026-12-25",
+      "scenarios": [
+        {
+          "setting": "Looking through old family photos",
+          "prompt": "Your sibling asks why you’re smiling at a childhood photo. How could you explain that it has brought back warm feelings?",
+          "sample": "I’m feeling sentimental looking at these photos. We were so little."
+        },
+        {
+          "setting": "At a farewell gathering",
+          "prompt": "A friend notices you’ve gone quiet while everyone is saying goodbye. How could you explain that the occasion is bringing up tender feelings?",
+          "sample": "I’m feeling a bit sentimental. I’ll really miss seeing everyone each week."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8241,6 +8313,16 @@
         "daily-2026-12-24-1",
         "daily-2026-12-24-2",
         "daily-2026-12-24-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-25",
+      "theme": "feelings",
+      "phraseIds": [
+        "daily-2026-12-25-1",
+        "daily-2026-12-25-2",
+        "daily-2026-12-25-3"
       ],
       "origin": "generated"
     }
