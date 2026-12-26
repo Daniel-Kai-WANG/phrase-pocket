@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 54,
-  "publishedAt": "2026-12-26T00:08:09.187Z",
+  "revision": 55,
+  "publishedAt": "2026-12-26T23:43:58.985Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7855,6 +7855,78 @@
           "sample": "Could you recommend somewhere to eat nearby? I’m looking for a casual lunch spot."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-27-1",
+      "expression": "Ta",
+      "meaning": "An informal way to say “thank you,” especially in everyday Australian and British English.",
+      "example": "Ta, I’ll grab that coffee now.",
+      "pronunciation": "Like “tah,” with a long open “ah” sound.",
+      "register": "Very casual and friendly.",
+      "note": "Use it for small, everyday acts of help or service. For a more formal or emphatic thank-you, say “Thanks” or “Thank you.”",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-27",
+      "scenarios": [
+        {
+          "setting": "A café",
+          "prompt": "The barista hands you your takeaway coffee. What could you say?",
+          "sample": "Ta, have a good one."
+        },
+        {
+          "setting": "At work",
+          "prompt": "A colleague passes you a document you asked for. Respond politely.",
+          "sample": "Ta, I’ll have a look at it this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-27-2",
+      "expression": "Yeah, nah",
+      "meaning": "A casual way to say no, often while acknowledging what someone has just said.",
+      "example": "Yeah, nah, I’ll give the late movie a miss. I’ve got an early start.",
+      "pronunciation": "Say “yeah” and then “nah,” with a brief pause or a slight drop in pitch between them.",
+      "register": "Informal and conversational.",
+      "note": "Despite starting with “yeah,” this usually signals a refusal or disagreement. Keep your answer clear if the listener may not know the expression.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-27",
+      "scenarios": [
+        {
+          "setting": "Making weekend plans",
+          "prompt": "Your friend suggests going out late, but you need to get up early. Reply casually.",
+          "sample": "Yeah, nah, I’ll sit this one out. I’m up early tomorrow."
+        },
+        {
+          "setting": "Talking about a film",
+          "prompt": "Someone asks if you’ve watched a film, and you haven’t. Answer informally.",
+          "sample": "Yeah, nah, I haven’t seen it yet."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-27-3",
+      "expression": "Bloody oath",
+      "meaning": "A very informal way to strongly agree or say that something is definitely true.",
+      "example": "“That was a fantastic meal.” “Bloody oath—it was delicious.”",
+      "pronunciation": "Say “BLOOD-y ohth,” stressing “bloody”; the “th” in “oath” is unvoiced, as in “think.”",
+      "register": "Very casual; mildly coarse because of “bloody.”",
+      "note": "It is common in informal Australian conversation, but avoid it in formal settings or when you are unsure whether mild swearing is welcome.",
+      "theme": "slang",
+      "source": "daily",
+      "sourceDate": "2026-12-27",
+      "scenarios": [
+        {
+          "setting": "Chatting after a live show",
+          "prompt": "Your friend says the band put on an amazing performance. Agree enthusiastically.",
+          "sample": "Bloody oath, they were brilliant."
+        },
+        {
+          "setting": "Discussing the weather",
+          "prompt": "A friend says it has been extremely hot all week. Show strong agreement.",
+          "sample": "Bloody oath—it’s been scorching."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8405,6 +8477,16 @@
         "daily-2026-12-26-1",
         "daily-2026-12-26-2",
         "daily-2026-12-26-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-27",
+      "theme": "slang",
+      "phraseIds": [
+        "daily-2026-12-27-1",
+        "daily-2026-12-27-2",
+        "daily-2026-12-27-3"
       ],
       "origin": "generated"
     }
