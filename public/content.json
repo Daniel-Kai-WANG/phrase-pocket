@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 53,
-  "publishedAt": "2026-12-25T00:19:45.840Z",
+  "revision": 54,
+  "publishedAt": "2026-12-26T00:08:09.187Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7783,6 +7783,78 @@
           "sample": "I’m feeling a bit sentimental. I’ll really miss seeing everyone each week."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-26-1",
+      "expression": "Do I need to collect my bags during the stopover?",
+      "meaning": "Ask whether you must pick up your checked luggage at an intermediate airport before continuing your trip.",
+      "example": "I’ve got a short connection in Singapore. Do I need to collect my bags during the stopover?",
+      "pronunciation": "Stress COLlect, BAGS and STOPover. Link “need to” smoothly: “needə”.",
+      "register": "Polite and neutral; suitable for airline staff.",
+      "note": "Ask this when checking in or confirming what to do during a connection. If your journey has multiple flights, say “stopover” or “connection” to make the situation clear.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-26",
+      "scenarios": [
+        {
+          "setting": "At an airline check-in desk before a connecting flight",
+          "prompt": "You have two flights on one booking and want to know what happens to your checked luggage between them.",
+          "sample": "Do I need to collect my bags during the stopover, or will they go straight to my final destination?"
+        },
+        {
+          "setting": "Speaking to airline staff after your flight itinerary changes",
+          "prompt": "Your new route includes a longer wait at another airport, and you’re unsure what to do about your luggage.",
+          "sample": "My flight has been rerouted through Melbourne. Do I need to collect my bags during the stopover?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-26-2",
+      "expression": "Is this fare valid for the whole journey?",
+      "meaning": "Ask whether the ticket or price covers your entire trip, rather than only part of it.",
+      "example": "I’m changing trains once. Is this fare valid for the whole journey?",
+      "pronunciation": "Stress FARE, VALid and WHOLE. Keep “for the” light and quick.",
+      "register": "Polite and neutral; useful with transport staff or when buying a ticket.",
+      "note": "Use this when your trip involves more than one leg or operator. You can name the destination to avoid confusion.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-26",
+      "scenarios": [
+        {
+          "setting": "At a railway ticket counter",
+          "prompt": "Your train trip includes a change at another station, and you want to check your ticket covers both trains.",
+          "sample": "I change trains at Geelong. Is this fare valid for the whole journey?"
+        },
+        {
+          "setting": "At a bus information desk",
+          "prompt": "You’re travelling across town and want to check whether one ticket covers the full route.",
+          "sample": "I’m going all the way to the airport. Is this fare valid for the whole journey?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-26-3",
+      "expression": "Could you recommend somewhere to eat nearby?",
+      "meaning": "Politely ask someone to suggest a place to get food close to where you are.",
+      "example": "We’ve just checked into the hotel. Could you recommend somewhere to eat nearby?",
+      "pronunciation": "Stress MENd and NEAR. In relaxed speech, “could you” often runs together: “couldja”.",
+      "register": "Friendly and polite; appropriate with hotel staff, locals or other travellers.",
+      "note": "You can make the request more specific by adding what you’re after, such as “somewhere casual” or “a good café”.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2026-12-26",
+      "scenarios": [
+        {
+          "setting": "At a hotel reception",
+          "prompt": "You’ve arrived late and want a convenient place for dinner.",
+          "sample": "Could you recommend somewhere to eat nearby that’s still open?"
+        },
+        {
+          "setting": "At a visitor information centre",
+          "prompt": "You’re exploring a new town and would like a local suggestion for lunch.",
+          "sample": "Could you recommend somewhere to eat nearby? I’m looking for a casual lunch spot."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8323,6 +8395,16 @@
         "daily-2026-12-25-1",
         "daily-2026-12-25-2",
         "daily-2026-12-25-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "travel",
+      "phraseIds": [
+        "daily-2026-12-26-1",
+        "daily-2026-12-26-2",
+        "daily-2026-12-26-3"
       ],
       "origin": "generated"
     }
