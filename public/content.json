@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 55,
-  "publishedAt": "2026-12-26T23:43:58.985Z",
+  "revision": 56,
+  "publishedAt": "2026-12-27T23:59:39.789Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7927,6 +7927,78 @@
           "sample": "Bloody oath—it’s been scorching."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-28-1",
+      "expression": "I didn't catch your name.",
+      "meaning": "A polite way to say you didn't hear or remember someone's name and invite them to say it again.",
+      "example": "Sorry, I didn't catch your name when we were introduced.",
+      "pronunciation": "Link “didn't” and “catch” smoothly; put the main stress on “name.”",
+      "register": "Polite and conversational; suitable for everyday introductions.",
+      "note": "You can soften it with “Sorry” or “I’m sorry.” It usually means you missed the name, not that the person failed to introduce themselves.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-28",
+      "scenarios": [
+        {
+          "setting": "Meeting someone at a neighbourhood barbecue",
+          "prompt": "You were introduced while people were talking over each other. Ask the person to repeat their name.",
+          "sample": "Sorry, I didn't catch your name. Could you say it again?"
+        },
+        {
+          "setting": "Chatting with someone after a community class",
+          "prompt": "You spoke briefly earlier but can't remember the other person's name. Ask politely.",
+          "sample": "I’m sorry, I didn't catch your name earlier."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-2",
+      "expression": "Anyway, how about you?",
+      "meaning": "A friendly way to turn the conversation back to the other person and invite them to share their experience or opinion.",
+      "example": "I usually go for a walk before work. Anyway, how about you?",
+      "pronunciation": "Say “anyway” lightly, then give “you” a little emphasis as you hand over the turn.",
+      "register": "Informal and friendly.",
+      "note": "It works well after you've answered a question yourself. A brief pause before it helps the change of turn feel natural.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-28",
+      "scenarios": [
+        {
+          "setting": "Talking with a colleague about morning routines",
+          "prompt": "You’ve described what you usually do before work. Invite your colleague to share their routine.",
+          "sample": "I like to have breakfast at home. Anyway, how about you?"
+        },
+        {
+          "setting": "Chatting with a neighbour about weekend activities",
+          "prompt": "You’ve mentioned a walk you enjoyed. Ask what the other person likes doing.",
+          "sample": "I often walk along the river on weekends. Anyway, how about you?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-3",
+      "expression": "That sounds like quite an experience.",
+      "meaning": "A warm response to hearing about something unusual, challenging, or memorable.",
+      "example": "You got caught in a storm halfway through the hike? That sounds like quite an experience.",
+      "pronunciation": "Stress “sounds” and “experience.” Keep the tone interested rather than dramatic.",
+      "register": "Conversational and slightly polished; appropriate for friendly chats.",
+      "note": "It acknowledges the other person's story and encourages them to say more. Use a curious tone so it doesn't sound sarcastic.",
+      "theme": "small-talk",
+      "source": "daily",
+      "sourceDate": "2026-12-28",
+      "scenarios": [
+        {
+          "setting": "Meeting a friend of a friend at a café",
+          "prompt": "They tell you their train stopped unexpectedly during a recent trip. React with interest.",
+          "sample": "You were stuck there for hours? That sounds like quite an experience."
+        },
+        {
+          "setting": "Chatting with a neighbour in the lift",
+          "prompt": "They mention helping out at a busy local festival all weekend. Respond warmly.",
+          "sample": "You volunteered both days? That sounds like quite an experience."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8487,6 +8559,16 @@
         "daily-2026-12-27-1",
         "daily-2026-12-27-2",
         "daily-2026-12-27-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-28",
+      "theme": "small-talk",
+      "phraseIds": [
+        "daily-2026-12-28-1",
+        "daily-2026-12-28-2",
+        "daily-2026-12-28-3"
       ],
       "origin": "generated"
     }
