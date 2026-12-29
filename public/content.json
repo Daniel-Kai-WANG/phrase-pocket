@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 56,
-  "publishedAt": "2026-12-27T23:59:39.789Z",
+  "revision": 57,
+  "publishedAt": "2026-12-29T03:01:27.876Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -7999,6 +7999,78 @@
           "sample": "You volunteered both days? That sounds like quite an experience."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-29-1",
+      "expression": "I hear where you're coming from.",
+      "meaning": "I understand the reasons or feelings behind what someone is saying, even if I don't fully agree.",
+      "example": "I hear where you're coming from, but I still think we should talk to them first.",
+      "pronunciation": "Say it smoothly: “I HEAR where you're COM-ing from.” The words “where you're” often run together.",
+      "register": "Neutral; natural in everyday conversations.",
+      "note": "Useful for showing empathy during a disagreement. It signals understanding, not necessarily agreement.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-29",
+      "scenarios": [
+        {
+          "setting": "A conversation with your partner about how to spend the weekend",
+          "prompt": "Your partner says they need a quiet weekend after a busy week. Respond in a way that shows you understand, then share a different preference.",
+          "sample": "I hear where you're coming from. I was hoping to see our friends, but we could make plans for next weekend instead."
+        },
+        {
+          "setting": "A chat with a friend about a misunderstanding",
+          "prompt": "Your friend explains why they felt uncomfortable when you joked about them. Acknowledge their perspective.",
+          "sample": "I hear where you're coming from. I didn't realise that joke would land that way, and I'm sorry."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-2",
+      "expression": "I don't want this to come between us.",
+      "meaning": "I don't want this disagreement or problem to harm our relationship.",
+      "example": "We see the issue differently, but I don't want this to come between us.",
+      "pronunciation": "Stress “DON'T” and “BE-tween”: “I DON'T want this to come beTWEEN us.” Link “come between” smoothly.",
+      "register": "Warm and sincere; suitable for personal conversations.",
+      "note": "Use it when you want to protect a relationship while still recognising that a problem needs attention. It doesn't mean the issue has been resolved.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-29",
+      "scenarios": [
+        {
+          "setting": "A disagreement with a sibling about a family decision",
+          "prompt": "You and your sibling disagree about how to handle a family matter. Reassure them that your bond matters to you.",
+          "sample": "We might not agree on what to do, but I don't want this to come between us."
+        },
+        {
+          "setting": "A conversation with a close friend after a tense exchange",
+          "prompt": "You both said things sharply during an argument. Tell your friend you value the friendship and want to work through the issue.",
+          "sample": "I value our friendship, and I don't want this to come between us. Can we talk about what happened?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-3",
+      "expression": "Can we pick this up when we're both calmer?",
+      "meaning": "Can we pause this difficult conversation and return to it after we've had time to settle down?",
+      "example": "We're both getting frustrated. Can we pick this up when we're both calmer?",
+      "pronunciation": "Emphasise “PICK this UP” and “CAL-mer”: “Can we PICK this UP when we're both CAL-mer?” Keep the question gentle, not sharp.",
+      "register": "Neutral and considerate; common in personal conversations.",
+      "note": "This can help prevent an argument from escalating. Make sure you genuinely return to the conversation rather than using it to avoid the issue.",
+      "theme": "relationships",
+      "source": "daily",
+      "sourceDate": "2026-12-29",
+      "scenarios": [
+        {
+          "setting": "A disagreement with your partner at home",
+          "prompt": "The discussion is getting heated, and neither of you is listening well. Suggest taking a break and continuing later.",
+          "sample": "I want to sort this out, but we're both worked up. Can we pick this up when we're both calmer?"
+        },
+        {
+          "setting": "A difficult phone call with a family member",
+          "prompt": "A relative is upset, and the conversation is becoming unproductive. Ask to continue after you've both had some time.",
+          "sample": "I care about what you're saying, but I don't think we're getting anywhere right now. Can we pick this up when we're both calmer?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8569,6 +8641,16 @@
         "daily-2026-12-28-1",
         "daily-2026-12-28-2",
         "daily-2026-12-28-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "relationships",
+      "phraseIds": [
+        "daily-2026-12-29-1",
+        "daily-2026-12-29-2",
+        "daily-2026-12-29-3"
       ],
       "origin": "generated"
     }
