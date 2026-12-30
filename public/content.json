@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 57,
-  "publishedAt": "2026-12-29T03:01:27.876Z",
+  "revision": 58,
+  "publishedAt": "2026-12-30T01:22:46.701Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -8071,6 +8071,78 @@
           "sample": "I care about what you're saying, but I don't think we're getting anywhere right now. Can we pick this up when we're both calmer?"
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-30-1",
+      "expression": "Could you give me a hand with ...?",
+      "meaning": "A polite, everyday way to ask someone to help you with a task.",
+      "example": "Could you give me a hand with these figures before the client meeting?",
+      "pronunciation": "Say “give me a” quickly, almost like “giv-uh-mee”; stress “hand” and the task.",
+      "register": "Friendly and neutral; suitable for colleagues, though a more formal request may suit a senior client.",
+      "note": "Name the task after “with.” For a more specific request, say what kind of help you need.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-30",
+      "scenarios": [
+        {
+          "setting": "Preparing a presentation with a colleague",
+          "prompt": "Ask your colleague to check whether the slides are clear.",
+          "sample": "Could you give me a hand with these slides and check whether the key points are clear?"
+        },
+        {
+          "setting": "Handling a delivery at work",
+          "prompt": "Ask a nearby coworker to help move some boxes to the storeroom.",
+          "sample": "Could you give me a hand with these boxes? I need to get them to the storeroom."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-30-2",
+      "expression": "Can we pencil in ...?",
+      "meaning": "A way to suggest putting a date or time in the calendar provisionally, before it is fully confirmed.",
+      "example": "Can we pencil in Thursday afternoon for the planning session?",
+      "pronunciation": "Stress “pencil” and the day or time that follows; link “in” smoothly to the next word.",
+      "register": "Neutral and conversational; common in workplace planning.",
+      "note": "Use it when the plan is not final. Confirm later if availability or details could change.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-30",
+      "scenarios": [
+        {
+          "setting": "Organising a meeting with a teammate",
+          "prompt": "Suggest a provisional time next Tuesday morning for a project discussion.",
+          "sample": "Can we pencil in Tuesday morning for the project discussion?"
+        },
+        {
+          "setting": "Planning a training session with a manager",
+          "prompt": "Suggest holding a training session in the first week of next month, while noting the date may change.",
+          "sample": "Can we pencil in the first week of next month for the training session? I’ll confirm the exact day soon."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-30-3",
+      "expression": "I’ll get onto it.",
+      "meaning": "A reassuring way to say that you will start dealing with a task soon.",
+      "example": "Thanks for letting me know about the error. I’ll get onto it this morning.",
+      "pronunciation": "In Australian speech, “get onto it” often runs together; stress “get” and “on.”",
+      "register": "Informal and professional; natural with colleagues, but choose a more formal alternative for a formal email.",
+      "note": "It signals that you will act, but does not promise a completion time. Add a timeframe if one matters.",
+      "theme": "work",
+      "source": "daily",
+      "sourceDate": "2026-12-30",
+      "scenarios": [
+        {
+          "setting": "A colleague reports a problem with a shared document",
+          "prompt": "Acknowledge the problem and say you will start fixing it shortly.",
+          "sample": "Thanks for spotting that. I’ll get onto it now and check the figures."
+        },
+        {
+          "setting": "Your supervisor asks you to arrange a replacement for a faulty office monitor",
+          "prompt": "Respond positively and say you will start arranging the replacement today.",
+          "sample": "No problem. I’ll get onto it today and find out how to arrange a replacement."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8651,6 +8723,16 @@
         "daily-2026-12-29-1",
         "daily-2026-12-29-2",
         "daily-2026-12-29-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-30",
+      "theme": "work",
+      "phraseIds": [
+        "daily-2026-12-30-1",
+        "daily-2026-12-30-2",
+        "daily-2026-12-30-3"
       ],
       "origin": "generated"
     }
