@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 58,
-  "publishedAt": "2026-12-30T01:22:46.701Z",
+  "revision": 59,
+  "publishedAt": "2026-12-31T01:06:20.934Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -8143,6 +8143,78 @@
           "sample": "No problem. I’ll get onto it today and find out how to arrange a replacement."
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-31-1",
+      "expression": "Are we still on for …?",
+      "meaning": "A casual way to check whether an agreed plan is still happening.",
+      "example": "Are we still on for dinner at seven?",
+      "pronunciation": "Stress “still” and the final time or activity: “Are we STILL on for dinner?”",
+      "register": "Informal; suitable for friends and familiar colleagues.",
+      "note": "Use it when you already have a plan and want to confirm it, rather than to suggest a new one.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-31",
+      "scenarios": [
+        {
+          "setting": "Before meeting a friend for dinner",
+          "prompt": "You arranged dinner earlier in the week, but have not heard from your friend today. Check that the plan is still happening.",
+          "sample": "Are we still on for dinner tonight? I can meet you at the station."
+        },
+        {
+          "setting": "On the day of a group outing",
+          "prompt": "Your friends planned to go to the beach, but the weather looks uncertain. Ask whether the group is still going.",
+          "sample": "Are we still on for the beach, or should we make another plan?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-2",
+      "expression": "I might duck out early.",
+      "meaning": "A casual way to say you may leave an event before it finishes.",
+      "example": "I might duck out early tonight; I’ve got an early start tomorrow.",
+      "pronunciation": "“Duck out” is usually said smoothly as one unit; give “early” a little emphasis.",
+      "register": "Informal and conversational.",
+      "note": "It sounds less abrupt than simply announcing that you are leaving. “Might” keeps it tentative.",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-31",
+      "scenarios": [
+        {
+          "setting": "At a friend’s birthday dinner",
+          "prompt": "You want to let the host know you may not stay until the end because you have an early morning.",
+          "sample": "Thanks for inviting me. I might duck out early, but I’m really glad I could come."
+        },
+        {
+          "setting": "At a neighbourhood barbecue",
+          "prompt": "You have enjoyed the gathering but need to leave before most of the guests do. Tell someone nearby.",
+          "sample": "I might duck out early and catch the last bus home. It’s been lovely seeing everyone."
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-3",
+      "expression": "Save me a spot.",
+      "meaning": "A friendly request for someone to keep a place for you, such as a seat or position in a queue.",
+      "example": "I’m just grabbing a drink—save me a spot near you.",
+      "pronunciation": "Stress “save” and “spot”; keep the rest light: “SAVE me a SPOT.”",
+      "register": "Informal; common among friends and other familiar people.",
+      "note": "You can specify the place after it, as in “Save me a spot at the table.”",
+      "theme": "social",
+      "source": "daily",
+      "sourceDate": "2026-12-31",
+      "scenarios": [
+        {
+          "setting": "Meeting friends at an outdoor concert",
+          "prompt": "Your friend has arrived before you and found a good place. Ask them to keep room for you.",
+          "sample": "I’m five minutes away—save me a spot near the front if you can."
+        },
+        {
+          "setting": "Joining friends at a busy café",
+          "prompt": "Your friend is already inside while you wait to order. Ask them to keep a seat for you.",
+          "sample": "I’ll order at the counter. Save me a spot at your table, please."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8733,6 +8805,16 @@
         "daily-2026-12-30-1",
         "daily-2026-12-30-2",
         "daily-2026-12-30-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2026-12-31",
+      "theme": "social",
+      "phraseIds": [
+        "daily-2026-12-31-1",
+        "daily-2026-12-31-2",
+        "daily-2026-12-31-3"
       ],
       "origin": "generated"
     }
