@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 59,
-  "publishedAt": "2026-12-31T01:06:20.934Z",
+  "revision": 60,
+  "publishedAt": "2027-01-01T01:26:41.766Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -8215,6 +8215,78 @@
           "sample": "I’ll order at the counter. Save me a spot at your table, please."
         }
       ]
+    },
+    {
+      "id": "daily-2027-01-01-1",
+      "expression": "I'm bracing myself",
+      "meaning": "I'm preparing emotionally for something difficult or unpleasant that I expect to happen.",
+      "example": "I'm bracing myself for the feedback on my first presentation.",
+      "pronunciation": "Stress BRACING: “I'm BRAY-sing myself.”",
+      "register": "Everyday and conversational; suitable with friends or colleagues.",
+      "note": "You can follow it with “for” and the thing you expect: “bracing myself for the results.” It suggests nervous anticipation, not certainty that things will go badly.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2027-01-01",
+      "scenarios": [
+        {
+          "setting": "Waiting for medical test results",
+          "prompt": "A friend asks how you're coping while you wait for a call from the clinic. What do you say?",
+          "sample": "I'm bracing myself for the call, but I'm trying to keep busy."
+        },
+        {
+          "setting": "An overdue household bill",
+          "prompt": "Your housemate asks how you feel about opening a bill that might be expensive. What do you say?",
+          "sample": "I'm bracing myself for a big number when I open it."
+        }
+      ]
+    },
+    {
+      "id": "daily-2027-01-01-2",
+      "expression": "a pang of ...",
+      "meaning": "A pang of an emotion is a sudden, brief, and often strong feeling, such as sadness, regret, or envy.",
+      "example": "I felt a pang of envy when I saw my friends' holiday photos.",
+      "pronunciation": "“Pang” rhymes with “bang”; stress PANG.",
+      "register": "Neutral; a little more expressive than simply saying “I felt”.",
+      "note": "Follow “a pang of” with a noun naming the feeling: “a pang of sadness” or “a pang of regret.” It often describes a passing emotion.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2027-01-01",
+      "scenarios": [
+        {
+          "setting": "Looking at photos from a school reunion",
+          "prompt": "Someone asks what went through your mind when you saw the photos. Describe your reaction.",
+          "sample": "I felt a pang of nostalgia when I saw everyone together again."
+        },
+        {
+          "setting": "Hearing a song connected to an old home",
+          "prompt": "A friend asks why a familiar song made you pause. Explain the feeling it brought up.",
+          "sample": "I got a pang of sadness because it reminded me of that time in my life."
+        }
+      ]
+    },
+    {
+      "id": "daily-2027-01-01-3",
+      "expression": "I'm a bit out of my depth",
+      "meaning": "I feel unsure or overwhelmed because a situation is more difficult or unfamiliar than I can comfortably handle.",
+      "example": "I'm a bit out of my depth with all the technical terms in this discussion.",
+      "pronunciation": "“Out of my depth”: say “out-uhv-my-DEPTH,” with the stress on DEPTH.",
+      "register": "Conversational and suitable in both social and work situations.",
+      "note": "Use it when you want to admit that something feels beyond your experience. It can invite someone to explain or help; it usually isn't a dramatic complaint.",
+      "theme": "feelings",
+      "source": "daily",
+      "sourceDate": "2027-01-01",
+      "scenarios": [
+        {
+          "setting": "Joining a discussion about an unfamiliar subject",
+          "prompt": "A colleague asks why you've been quiet during a conversation full of specialist terms. What do you tell them?",
+          "sample": "I'm a bit out of my depth, so I haven't known what to add."
+        },
+        {
+          "setting": "Helping organise a community event",
+          "prompt": "The organiser asks how you feel about managing the sound equipment for the first time. Answer honestly.",
+          "sample": "I'm a bit out of my depth with the equipment. Could someone show me how it works?"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8815,6 +8887,16 @@
         "daily-2026-12-31-1",
         "daily-2026-12-31-2",
         "daily-2026-12-31-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2027-01-01",
+      "theme": "feelings",
+      "phraseIds": [
+        "daily-2027-01-01-1",
+        "daily-2027-01-01-2",
+        "daily-2027-01-01-3"
       ],
       "origin": "generated"
     }
