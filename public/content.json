@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 60,
-  "publishedAt": "2027-01-01T01:26:41.766Z",
+  "revision": 61,
+  "publishedAt": "2027-01-02T01:15:02.629Z",
   "personalCheckedAt": "2026-11-10T09:01:58.948Z",
   "dailyCheckedAt": "2026-11-10T05:53:23.534Z",
   "sourceSyncMode": "scheduled",
@@ -8287,6 +8287,78 @@
           "sample": "I'm a bit out of my depth with the equipment. Could someone show me how it works?"
         }
       ]
+    },
+    {
+      "id": "daily-2027-01-02-1",
+      "expression": "within walking distance",
+      "meaning": "Close enough to reach on foot without needing a car or public transport.",
+      "example": "The gallery is within walking distance of the train station.",
+      "pronunciation": "Stress “WITH-in” and “DIS-tance”; say “walking” with a short, unstressed ending.",
+      "register": "Neutral; common in everyday conversation and travel information.",
+      "note": "Often used with “of” to name the place nearby: “within walking distance of the beach.”",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2027-01-02",
+      "scenarios": [
+        {
+          "setting": "Choosing a hotel",
+          "prompt": "You want to know whether you can reach the main shops on foot from your hotel. Ask the receptionist.",
+          "sample": "Are the main shops within walking distance of here?"
+        },
+        {
+          "setting": "Planning a sightseeing day",
+          "prompt": "A friend asks how you’ll get from the station to the museum. Explain that you can walk there.",
+          "sample": "The museum is within walking distance of the station, so we can just walk."
+        }
+      ]
+    },
+    {
+      "id": "daily-2027-01-02-2",
+      "expression": "get around",
+      "meaning": "To travel from place to place in an area, especially while visiting it.",
+      "example": "We used the tram to get around Melbourne.",
+      "pronunciation": "Stress “around”; link the words smoothly: “get-uh-ROUND.”",
+      "register": "Neutral and conversational.",
+      "note": "You can add how you travel: “get around by bus,” “get around on foot,” or “get around without a car.”",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2027-01-02",
+      "scenarios": [
+        {
+          "setting": "At a visitor information desk",
+          "prompt": "Ask for advice on travelling around the city without hiring a car.",
+          "sample": "What’s the easiest way to get around the city without a car?"
+        },
+        {
+          "setting": "Planning a weekend away",
+          "prompt": "Your travel companion suggests visiting several places outside town. Ask whether a bicycle would be practical for travelling between them.",
+          "sample": "Would a bicycle make it easy to get around to those places?"
+        }
+      ]
+    },
+    {
+      "id": "daily-2027-01-02-3",
+      "expression": "keep an eye on your belongings",
+      "meaning": "To watch your bags and other possessions so they are not lost or taken.",
+      "example": "Keep an eye on your belongings while you’re waiting in the busy terminal.",
+      "pronunciation": "The main stress falls on “EYE” and “LONG”; say “belongings” as “bih-LONG-ingz.”",
+      "register": "Neutral; often used as a friendly reminder or safety warning.",
+      "note": "It can sound helpful and practical. Use a calm tone, especially when speaking to someone you don’t know.",
+      "theme": "travel",
+      "source": "daily",
+      "sourceDate": "2027-01-02",
+      "scenarios": [
+        {
+          "setting": "At an airport café",
+          "prompt": "Your travel companion is about to leave their bag unattended while ordering. Give them a gentle reminder.",
+          "sample": "Could you keep an eye on your belongings while I grab the coffees?"
+        },
+        {
+          "setting": "On a crowded ferry",
+          "prompt": "A family nearby has several bags beside them. Offer a friendly travel safety tip.",
+          "sample": "It’s pretty crowded here, so it’s worth keeping an eye on your belongings."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -8897,6 +8969,16 @@
         "daily-2027-01-01-1",
         "daily-2027-01-01-2",
         "daily-2027-01-01-3"
+      ],
+      "origin": "generated"
+    },
+    {
+      "date": "2027-01-02",
+      "theme": "travel",
+      "phraseIds": [
+        "daily-2027-01-02-1",
+        "daily-2027-01-02-2",
+        "daily-2027-01-02-3"
       ],
       "origin": "generated"
     }
